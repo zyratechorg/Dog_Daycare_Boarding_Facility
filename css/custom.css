@@ -98,3 +98,32 @@ p.text-lg {
   font-size: 1.1875rem !important; /* ~19px instead of 18px */
   line-height: 1.7 !important;
 }
+
+/* Premium hover effects for buttons and CTA links throughout the website */
+button,
+a.bg-skyblue,
+a.bg-navy-900,
+a.bg-white,
+a.bg-transparent,
+a[class*="bg-"] {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+button:hover,
+a.bg-skyblue:hover,
+a.bg-navy-900:hover,
+a.bg-white:hover,
+a.bg-transparent:hover,
+a[class*="bg-"]:hover {
+  transform: translateY(-2px) scale(1.03) !important;
+  box-shadow: 0 12px 20px -5px rgba(56, 189, 248, 0.15) !important;
+}
+
+button:active,
+a.bg-skyblue:active,
+a.bg-navy-900:active,
+a.bg-white:active,
+a.bg-transparent:active,
+a[class*="bg-"]:active {
+  transform: translateY(0) scale(0.97) !important;
+}
