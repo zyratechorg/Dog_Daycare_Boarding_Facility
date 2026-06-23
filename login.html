@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - PAWSTAY Client Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="logo.png">
+  <style>
+    .auth-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: calc(100vh - 180px);
+      padding: 40px 5%;
+    }
+    .auth-card {
+      background: var(--white);
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-lg);
+      padding: 40px;
+      width: 100%;
+      max-width: 450px;
+      border: 3px solid rgba(56, 189, 248, 0.15);
+      text-align: center;
+    }
+    .auth-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-heading);
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 25px;
+    }
+    .auth-logo img {
+      height: 45px;
+      border-radius: 8px;
+    }
+    .form-group {
+      margin-bottom: 20px;
+      text-align: left;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+      color: var(--charcoal);
+    }
+    .form-control {
+      width: 100%;
+      padding: 12px;
+      border: 2px solid rgba(56, 189, 248, 0.2);
+      border-radius: 12px;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      transition: var(--transition);
+    }
+    .form-control:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+    .auth-footer-text {
+      margin-top: 20px;
+      color: var(--slate-text);
+      font-size: 0.95rem;
+    }
+    .auth-footer-text a {
+      color: var(--primary);
+      font-weight: 600;
+    }
+    .auth-footer-text a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <img src="logo.png" alt="PAWSTAY Logo" style="height: 40px; width: auto; border-radius: 8px;">
+      PAWSTAY
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="home2.html">Home 2</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html" class="active">Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- Login Area -->
+  <main class="auth-container">
+    <div class="auth-card">
+      <div class="auth-logo">
+        <img src="logo.png" alt="PAWSTAY Logo">
+        PAWSTAY
+      </div>
+      <h2 style="font-family: var(--font-heading); margin-bottom: 25px;">Welcome Back! 👋</h2>
+      
+      <form id="login-form">
+        <div class="form-group">
+          <label for="l-email">Email Address</label>
+          <input type="email" id="l-email" class="form-control" placeholder="e.g. sarah@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="l-pass">Password</label>
+          <input type="password" id="l-pass" class="form-control" placeholder="••••••••" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Log In 🐾</button>
+      </form>
+
+      <p class="auth-footer-text">Don't have a client account? <a href="signup.html">Create one now</a></p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid" style="margin-bottom:0;">
+      <div style="text-align:center; width:100%; grid-column: 1 / -1;">
+        <p>&copy; 2026 PAWSTAY Facility. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('login-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      // Set simple auth flag in localStorage
+      localStorage.setItem('isAuthenticated', 'true');
+      alert("Successfully logged in!");
+      window.location.href = "dashboard.html";
+    });
+  </script>
+
+</body>
+</html>

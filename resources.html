@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pet Care Resources - Pawsome Stay</title>
+  <meta name="description" content="Expert dog care tips, nutrition guides, training advice, and frequently asked questions for pet owners.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="logo.png">
+  <style>
+    .resource-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+    .resource-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: calc(var(--border-radius) - 4px);
+      margin-bottom: 15px;
+    }
+    .badge {
+      background-color: var(--primary);
+      color: var(--white);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-family: var(--font-heading);
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+    .badge.nutrition { background-color: var(--secondary); }
+    .badge.training { background-color: var(--accent); }
+
+    /* FAQ accordion styling */
+    .faq-sec {
+      background-color: var(--white);
+      border-top: 4px dashed rgba(56, 189, 248, 0.2);
+    }
+    .faq-container {
+      max-width: 800px;
+      margin: 40px auto 0;
+    }
+    .faq-item {
+      background-color: var(--bg-cream);
+      border-radius: var(--border-radius);
+      margin-bottom: 15px;
+      overflow: hidden;
+      border: 2px solid rgba(56, 189, 248, 0.1);
+    }
+    .faq-question {
+      padding: 20px;
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      user-select: none;
+      transition: var(--transition);
+    }
+    .faq-question:hover {
+      background-color: rgba(56, 189, 248, 0.05);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out;
+      padding: 0 20px;
+      color: var(--slate-text);
+    }
+    .faq-item.active .faq-answer {
+      padding: 0 20px 20px;
+    }
+    .faq-icon {
+      transition: transform 0.3s ease;
+      font-size: 1.25rem;
+    }
+    .faq-item.active .faq-icon {
+      transform: rotate(45deg);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <img src="logo.png" alt="Pawsome Stay Logo" style="height: 40px; width: auto; border-radius: 8px;">
+      PAWSTAY
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="home2.html">Home 2</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="resources.html" class="active">Resources</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html" class="btn btn-primary" style="padding: 8px 20px; color: white;">Client Portal</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <header class="page-hero">
+    <h1>Pet Care Resources</h1>
+    <p>Helpful guides, behavior and nutrition advice, and answers to all your dog boarding questions.</p>
+  </header>
+
+  <!-- Resources Grid -->
+  <main class="section-padding">
+    <h2 class="section-title" style="margin-bottom: 40px;">Featured Articles & Guides</h2>
+    
+    <div class="resource-grid">
+      <!-- Article 1 -->
+      <article class="card resource-card">
+        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&q=80&w=400" alt="Dog socialization">
+        <span class="badge training">Training Advice</span>
+        <h3>Socialization Tips for New Daycare Dogs</h3>
+        <p style="color: var(--slate-text); margin-top: 10px;">Learn how to ease your dog's separation anxiety and build positive socialization skills in group play environments.</p>
+      </article>
+
+      <!-- Article 2 -->
+      <article class="card resource-card">
+        <img src="https://images.unsplash.com/photo-1534361960057-19889db9621e?auto=format&fit=crop&q=80&w=400" alt="Dog food bowl">
+        <span class="badge nutrition">Nutrition Guides</span>
+        <h3>Understanding Canine Feeding Schedules</h3>
+        <p style="color: var(--slate-text); margin-top: 10px;">A balanced diet and consistent feeding schedule are key to your pet's energy and wellness. Find our recommended templates.</p>
+      </article>
+
+      <!-- Article 3 -->
+      <article class="card resource-card">
+        <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&q=80&w=400" alt="Happy dog sleeping">
+        <span class="badge">Dog Care Tips</span>
+        <h3>Preparing Your Dog for Overnight Boarding</h3>
+        <p style="color: var(--slate-text); margin-top: 10px;">What to pack, how to prepare their favorite food, and checklists to make sure your pup's overnight boarding is stress-free.</p>
+      </article>
+    </div>
+  </main>
+
+  <!-- FAQs Section -->
+  <section class="section-padding faq-sec">
+    <div class="text-center">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p style="color: var(--slate-text); max-width: 600px; margin: 15px auto 40px;">Have questions about booking, daycare trial runs, or safety measures? We have answered the most common questions here.</p>
+    </div>
+
+    <div class="faq-container">
+      <!-- FAQ 1 -->
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>What vaccines do you require for boarding and daycare?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>We require Rabies, DHPP, and Bordetella vaccinations for all guests. All vaccinations must be administered by a certified vet at least 48 hours prior to boarding or daycare entry.</p>
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>Can I watch my dog while they are playing?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>Yes, absolutely! We have high-definition live webcams in all play areas. You can access the webcam feeds inside our secure Client Portal dashboard from 9 AM to 5 PM daily.</p>
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>What happens if my dog gets anxious or does not get along with others?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>Our staff members are trained to monitor canine body language closely. If a dog shows signs of stress, we move them to a quieter environment or a private suite for relaxation. We also offer individualized playtime options.</p>
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>Can you administer medication or follow special diets?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>Yes, our caregivers are fully trained in administering oral and topical medications. We also strictly follow individual feeding schedules, including raw food and special medical diets, at no extra cost.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>PAWSTAY</h3>
+        <p style="opacity: 0.8; margin-top: 15px;">The ultimate home-away-from-home for happy, healthy dogs. Daycare, boarding, grooming, and training programs.</p>
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7c4.78-.75 8.44-4.9 8.44-9.9 0-5.53-4.5-10.02-10-10.02z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Twitter">
+            <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="YouTube">
+            <svg viewBox="0 0 24 24"><path d="M23.498 6.163a3.003 3.003 0 00-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.508a3.003 3.003 0 00-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 002.11 2.11c1.87.508 9.388.508 9.388.508s7.518 0 9.388-.508a3.003 3.003 0 002.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services & Rates</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="resources.html">Pet Care Resources</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Hours & Contact</h4>
+        <p style="opacity: 0.8; margin-bottom: 10px;">🐾 Open Daily: 7:00 AM - 7:00 PM</p>
+        <p style="opacity: 0.8; margin-bottom: 10px;">📞 Phone: (555) 123-PAWS</p>
+        <p style="opacity: 0.8;">📍 Address: 123 Bark Lane, Dogtown</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Pawsome Stay Facility. All rights reserved.</p>
+      <p>Made with 🐾 for dogs everywhere.</p>
+    </div>
+  </footer>
+
+  <script>
+    // FAQ Accordion
+    const faqQuestions = document.querySelectorAll('.faq-question');
+    faqQuestions.forEach(question => {
+      question.addEventListener('click', () => {
+        const item = question.parentElement;
+        const answer = item.querySelector('.faq-answer');
+        
+        // Toggle Active class
+        item.classList.toggle('active');
+
+        if (item.classList.contains('active')) {
+          answer.style.maxHeight = answer.scrollHeight + "px";
+        } else {
+          answer.style.maxHeight = "0px";
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

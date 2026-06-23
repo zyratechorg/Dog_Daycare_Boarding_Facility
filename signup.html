@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - PAWSTAY Client Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="logo.png">
+  <style>
+    .auth-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: calc(100vh - 180px);
+      padding: 40px 5%;
+    }
+    .auth-card {
+      background: var(--white);
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-lg);
+      padding: 40px;
+      width: 100%;
+      max-width: 500px;
+      border: 3px solid rgba(52, 211, 153, 0.15);
+      text-align: center;
+    }
+    .auth-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-heading);
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 25px;
+    }
+    .auth-logo img {
+      height: 45px;
+      border-radius: 8px;
+    }
+    .form-group {
+      margin-bottom: 20px;
+      text-align: left;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+      color: var(--charcoal);
+    }
+    .form-control {
+      width: 100%;
+      padding: 12px;
+      border: 2px solid rgba(56, 189, 248, 0.2);
+      border-radius: 12px;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      transition: var(--transition);
+    }
+    .form-control:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+    .auth-footer-text {
+      margin-top: 20px;
+      color: var(--slate-text);
+      font-size: 0.95rem;
+    }
+    .auth-footer-text a {
+      color: var(--primary);
+      font-weight: 600;
+    }
+    .auth-footer-text a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <img src="logo.png" alt="PAWSTAY Logo" style="height: 40px; width: auto; border-radius: 8px;">
+      PAWSTAY
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="home2.html">Home 2</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- Signup Area -->
+  <main class="auth-container">
+    <div class="auth-card">
+      <div class="auth-logo">
+        <img src="logo.png" alt="PAWSTAY Logo">
+        PAWSTAY
+      </div>
+      <h2 style="font-family: var(--font-heading); margin-bottom: 25px;">Create Your Account 🐾</h2>
+      
+      <form id="signup-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="s-owner">Owner's Name</label>
+            <input type="text" id="s-owner" class="form-control" placeholder="e.g. Sarah" required>
+          </div>
+          <div class="form-group">
+            <label for="s-email">Email Address</label>
+            <input type="email" id="s-email" class="form-control" placeholder="e.g. sarah@example.com" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="s-petname">Dog's Name</label>
+            <input type="text" id="s-petname" class="form-control" placeholder="e.g. Cooper" required>
+          </div>
+          <div class="form-group">
+            <label for="s-petbreed">Breed</label>
+            <input type="text" id="s-petbreed" class="form-control" placeholder="e.g. Golden Retriever" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="s-pass">Create Password</label>
+          <input type="password" id="s-pass" class="form-control" placeholder="••••••••" required>
+        </div>
+
+        <button type="submit" class="btn btn-secondary" style="width: 100%; margin-top: 10px;">Sign Up & Register 🐾</button>
+      </form>
+
+      <p class="auth-footer-text">Already registered? <a href="login.html">Log in here</a></p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid" style="margin-bottom:0;">
+      <div style="text-align:center; width:100%; grid-column: 1 / -1;">
+        <p>&copy; 2026 PAWSTAY Facility. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('signup-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      
+      const ownerName = document.getElementById('s-owner').value;
+      const petName = document.getElementById('s-petname').value;
+      const petBreed = document.getElementById('s-petbreed').value;
+
+      // Add to localStorage pet profiles
+      const currentPets = JSON.parse(localStorage.getItem('pets')) || [];
+      const newPet = {
+        id: 'pet-' + Date.now(),
+        name: petName,
+        breed: petBreed,
+        age: '1 year',
+        vaccineStatus: 'Up to date',
+        feedingSchedule: 'Feeding details to be updated'
+      };
+      
+      currentPets.push(newPet);
+      localStorage.setItem('pets', JSON.stringify(currentPets));
+      localStorage.setItem('isAuthenticated', 'true');
+
+      alert(`Account created! Welcome, ${ownerName} and ${petName}!`);
+      window.location.href = "dashboard.html";
+    });
+  </script>
+
+</body>
+</html>

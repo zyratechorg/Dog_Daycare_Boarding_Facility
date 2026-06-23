@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Portal - Pawsome Stay</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="logo.png">
+  <style>
+    /* Dashboard specific layout styling */
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      min-height: calc(100vh - 70px);
+    }
+    
+    /* Left sidebar navigation */
+    .sidebar {
+      background-color: var(--white);
+      border-right: 2px solid rgba(56, 189, 248, 0.1);
+      padding: 30px 20px;
+    }
+    .sidebar-menu {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .sidebar-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 20px;
+      border-radius: var(--border-radius);
+      font-weight: 500;
+      color: var(--slate-text);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .sidebar-link:hover,
+    .sidebar-link.active {
+      background-color: rgba(56, 189, 248, 0.1);
+      color: var(--primary);
+    }
+
+    /* Content Area */
+    .dashboard-content {
+      padding: 40px;
+      background-color: var(--bg-cream);
+    }
+    .dash-section {
+      display: none;
+    }
+    .dash-section.active {
+      display: block;
+      animation: fadeIn 0.4s ease;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Live Webcam Layout */
+    .webcam-container {
+      background-color: var(--white);
+      border-radius: var(--border-radius);
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+    }
+    .webcam-tabs {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .cam-tab {
+      padding: 8px 16px;
+      border-radius: 20px;
+      border: none;
+      background-color: var(--bg-cream);
+      font-family: var(--font-heading);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .cam-tab.active,
+    .cam-tab:hover {
+      background-color: var(--accent);
+      color: var(--white);
+    }
+    .webcam-stream {
+      aspect-ratio: 16/9;
+      width: 100%;
+      border-radius: var(--border-radius);
+      background-image: url('https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&q=80&w=800');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      border: 4px solid var(--white);
+      box-shadow: var(--shadow-sm);
+    }
+    .webcam-overlay {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      background-color: rgba(31, 41, 55, 0.8);
+      color: var(--white);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      background-color: red;
+      border-radius: 50%;
+      animation: pulse 1s infinite alternate;
+    }
+    @keyframes pulse {
+      0% { opacity: 0.3; }
+      100% { opacity: 1; }
+    }
+
+    /* Forms */
+    .form-group {
+      margin-bottom: 20px;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+      color: var(--charcoal);
+    }
+    .form-control {
+      width: 100%;
+      padding: 12px;
+      border: 2px solid rgba(56, 189, 248, 0.2);
+      border-radius: 12px;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      transition: var(--transition);
+    }
+    .form-control:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    /* Pet Cards styling */
+    .pet-card {
+      background-color: var(--white);
+      border-radius: var(--border-radius);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 20px;
+      border: 2px solid rgba(52, 211, 153, 0.1);
+    }
+    .pet-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+    .pet-avatar-placeholder {
+      width: 50px;
+      height: 50px;
+      background-color: rgba(56, 189, 248, 0.15);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+    }
+    .pet-details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+      font-size: 0.95rem;
+    }
+
+    /* Status badge colors */
+    .badge-status {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .vaccine {
+      background-color: rgba(52, 211, 153, 0.15);
+      color: var(--secondary-hover);
+    }
+    .status-confirmed {
+      background-color: rgba(52, 211, 153, 0.15);
+      color: var(--secondary-hover);
+    }
+    .status-pending {
+      background-color: rgba(251, 146, 60, 0.15);
+      color: var(--accent-hover);
+    }
+
+    /* Reservations List styling */
+    .reservation-item {
+      background-color: var(--white);
+      border-radius: var(--border-radius);
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 15px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Report Card / Activity Logs */
+    .timeline {
+      position: relative;
+      padding-left: 30px;
+      border-left: 3px dashed var(--primary);
+    }
+    .timeline-item {
+      position: relative;
+      margin-bottom: 30px;
+    }
+    .timeline-item::before {
+      content: '🐾';
+      position: absolute;
+      left: -42px;
+      top: 0;
+      background: var(--bg-cream);
+      border-radius: 50%;
+      padding: 2px;
+      font-size: 1.25rem;
+    }
+
+    @media (max-width: 900px) {
+      .dashboard-grid {
+        grid-template-columns: 1fr;
+      }
+      .sidebar {
+        border-right: none;
+        border-bottom: 2px solid rgba(56, 189, 248, 0.1);
+      }
+      .sidebar-menu {
+        flex-direction: row;
+        overflow-x: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" style="border-bottom: 2px solid rgba(56, 189, 248, 0.15);">
+    <a href="index.html" class="nav-brand">
+      <img src="logo.png" alt="Pawsome Stay Logo" style="height: 40px; width: auto; border-radius: 8px;">
+      PAWSTAY
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="home2.html">Home 2</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="dashboard.html" class="active">Client Portal</a></li>
+    </ul>
+  </nav>
+
+  <!-- Dashboard Container -->
+  <main class="dashboard-grid">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <ul class="sidebar-menu">
+        <li>
+          <div class="sidebar-link active" onclick="switchSection('dashboard')">
+            <span>📊</span> Dashboard
+          </div>
+        </li>
+        <li>
+          <div class="sidebar-link" onclick="switchSection('webcam')">
+            <span>📹</span> Live Webcams
+          </div>
+        </li>
+        <li>
+          <div class="sidebar-link" onclick="switchSection('booking')">
+            <span>📅</span> Book a Session
+          </div>
+        </li>
+        <li>
+          <div class="sidebar-link" onclick="switchSection('profiles')">
+            <span>🐶</span> Pet Profiles
+          </div>
+        </li>
+        <li>
+          <div class="sidebar-link" onclick="switchSection('report-cards')">
+            <span>📝</span> Daily Report Cards
+          </div>
+        </li>
+        <li>
+          <div class="sidebar-link" onclick="logout()" style="color: var(--accent);">
+            <span>🚪</span> Log Out
+          </div>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- Main Content Area -->
+    <section class="dashboard-content">
+      
+      <!-- SECTION 1: OVERVIEW DASHBOARD -->
+      <div id="section-dashboard" class="dash-section active">
+        <h2 style="font-family:var(--font-heading); margin-bottom: 10px;">Welcome Back, Pet Parent! 👋</h2>
+        <p style="color:var(--slate-text); margin-bottom: 30px;">Track upcoming reservations, check on reports, and stay connected with your pup's care.</p>
+        
+        <div style="display:grid; grid-template-columns: 1fr 1.5fr; gap: 30px;">
+          <div>
+            <h3 style="font-family:var(--font-heading); margin-bottom:15px; color:var(--primary);">Your Dogs</h3>
+            <div id="pet-profiles-container">
+              <!-- Rendered via JS -->
+            </div>
+          </div>
+          <div>
+            <h3 style="font-family:var(--font-heading); margin-bottom:15px; color:var(--accent);">Upcoming Reservations</h3>
+            <div id="reservations-list">
+              <!-- Rendered via JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 2: LIVE WEBCAMS -->
+      <div id="section-webcam" class="dash-section">
+        <h2 style="font-family:var(--font-heading); margin-bottom: 25px;">Live Webcam Streams 🎥</h2>
+        <div class="webcam-container">
+          <div class="webcam-tabs">
+            <button class="cam-tab active" data-cam="playroom">Indoor Playroom</button>
+            <button class="cam-tab" data-cam="garden">Outdoor turf Yard</button>
+            <button class="cam-tab" data-cam="suites">Boarding Suites</button>
+          </div>
+          
+          <div class="webcam-stream" id="webcam-view">
+            <div class="webcam-overlay">
+              <span class="live-dot"></span> LIVE: <span id="webcam-title-display">Indoor Playroom</span>
+            </div>
+          </div>
+          <p style="color:var(--slate-text); font-size:0.9rem; margin-top: 15px; text-align: center;">🐾 HD Webcams are active from 9:00 AM to 5:00 PM for client transparency and assurance.</p>
+        </div>
+      </div>
+
+      <!-- SECTION 3: BOOK SESSIONS -->
+      <div id="section-booking" class="dash-section">
+        <h2 style="font-family:var(--font-heading); margin-bottom: 25px;">Reserve a Stay / Book Service 📅</h2>
+        <div class="card" style="max-width: 650px;">
+          <form id="booking-form">
+            <div class="form-group">
+              <label for="booking-pet">Select Dog</label>
+              <select id="booking-pet" class="form-control" required>
+                <!-- Rendered dynamically -->
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="booking-service">Service Required</label>
+              <select id="booking-service" class="form-control" required>
+                <option>Daycare Session</option>
+                <option>Overnight Boarding</option>
+                <option>Luxury Spa Grooming</option>
+                <option>Positive Training Session</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="booking-date">Date</label>
+              <input type="date" id="booking-date" class="form-control" required>
+            </div>
+
+            <div class="form-group">
+              <label for="booking-addons">Grooming & Add-ons</label>
+              <select id="booking-addons" class="form-control">
+                <option>None</option>
+                <option>Full Bath & Brush</option>
+                <option>Nail Clip & File</option>
+                <option>Agility Fun Play Hour</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-accent" style="width: 100%; margin-top: 10px;">Confirm Reservation</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- SECTION 4: PET PROFILE MANAGER -->
+      <div id="section-profiles" class="dash-section">
+        <h2 style="font-family:var(--font-heading); margin-bottom: 25px;">Manage Pet Profiles 🐶</h2>
+        <div class="card" style="max-width: 650px; margin-bottom: 30px;">
+          <h3 style="font-family:var(--font-heading); margin-bottom:15px;">Add New Pet Profile</h3>
+          <form id="add-pet-form">
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap:15px;">
+              <div class="form-group">
+                <label for="pet-name">Dog's Name</label>
+                <input type="text" id="pet-name" class="form-control" placeholder="e.g. Cooper" required>
+              </div>
+              <div class="form-group">
+                <label for="pet-breed">Breed</label>
+                <input type="text" id="pet-breed" class="form-control" placeholder="e.g. Golden Retriever" required>
+              </div>
+            </div>
+
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap:15px;">
+              <div class="form-group">
+                <label for="pet-age">Age</label>
+                <input type="text" id="pet-age" class="form-control" placeholder="e.g. 3 years" required>
+              </div>
+              <div class="form-group">
+                <label for="pet-vaccines">Vaccination Status</label>
+                <select id="pet-vaccines" class="form-control">
+                  <option>Up to date</option>
+                  <option>Due soon</option>
+                  <option>Expired</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="pet-feeding">Feeding & Meds Schedule</label>
+              <textarea id="pet-feeding" class="form-control" rows="3" placeholder="e.g. 2 cups dry kibble at 8am..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;">Save Pet Profile</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- SECTION 5: DAILY ACTIVITY REPORT CARDS -->
+      <div id="section-report-cards" class="dash-section">
+        <h2 style="font-family:var(--font-heading); margin-bottom: 25px;">Daily Activity Report Cards 📝</h2>
+        
+        <div class="card" style="max-width: 800px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; border-bottom: 2px dashed rgba(56, 189, 248, 0.15); padding-bottom: 15px;">
+            <div>
+              <h3>Daily Report Card: Cooper</h3>
+              <p style="color:var(--slate-text); font-size:0.9rem;">Date: Today | Caregiver: Jessica</p>
+            </div>
+            <span class="badge-status status-confirmed">Excellent Day!</span>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <strong>9:30 AM - Morning Playtime 🎾</strong>
+              <p style="color:var(--slate-text); font-size:0.95rem; margin-top:5px;">Cooper was introduced to the outdoor turf group. He made buddies with two Corgis and engaged in active chase games. Energy level: Extremely high!</p>
+            </div>
+            <div class="timeline-item">
+              <strong>12:00 PM - Lunch & Rest Hour 🛏️</strong>
+              <p style="color:var(--slate-text); font-size:0.95rem; margin-top:5px;">Ate all of his 2-cup dry kibble feeding, drank water, and rested soundly in suite #4.</p>
+            </div>
+            <div class="timeline-item">
+              <strong>2:30 PM - Agility and Treat Puzzles 🎓</strong>
+              <p style="color:var(--slate-text); font-size:0.95rem; margin-top:5px;">Participated in agility training. He quickly solved the treat puzzle slider game. Very intelligent boy!</p>
+            </div>
+            <div class="timeline-item">
+              <strong>4:30 PM - Grooming Spa Bath ✂️</strong>
+              <p style="color:var(--slate-text); font-size:0.95rem; margin-top:5px;">Received a squeaky clean grooming bath with calming oatmeal shampoo. His coat is brushed and smelling clean!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="dashboard.js"></script>
+  <script>
+    // Security check - redirect if not authenticated
+    if (localStorage.getItem('isAuthenticated') !== 'true') {
+      window.location.href = "login.html";
+    }
+
+    // Tab/Section switching logic
+    function switchSection(sectionId) {
+      // Deactivate all links & sections
+      const links = document.querySelectorAll('.sidebar-link');
+      const sections = document.querySelectorAll('.dash-section');
+      
+      links.forEach(link => link.classList.remove('active'));
+      sections.forEach(sec => sec.classList.remove('active'));
+
+      // Find the clicked element link and active it
+      const clickedLink = Array.from(links).find(l => l.textContent.toLowerCase().includes(sectionId));
+      if (clickedLink) clickedLink.classList.add('active');
+
+      const targetSection = document.getElementById(`section-${sectionId}`);
+      if (targetSection) targetSection.classList.add('active');
+    }
+
+    function logout() {
+      localStorage.removeItem('isAuthenticated');
+      alert("You have logged out.");
+      window.location.href = "login.html";
+    }
+  </script>
+</body>
+</html>
