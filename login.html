@@ -1,144 +1,177 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Login - PAWSTAY Client Portal</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" type="image/png" href="logo.png">
-  <style>
-    .auth-container {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: calc(100vh - 180px);
-      padding: 40px 5%;
-    }
-    .auth-card {
-      background: var(--white);
-      border-radius: var(--border-radius);
-      box-shadow: var(--shadow-lg);
-      padding: 40px;
-      width: 100%;
-      max-width: 450px;
-      border: 3px solid rgba(56, 189, 248, 0.15);
-      text-align: center;
-    }
-    .auth-logo {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-family: var(--font-heading);
-      font-size: 1.8rem;
-      font-weight: 700;
-      color: var(--primary);
-      margin-bottom: 25px;
-    }
-    .auth-logo img {
-      height: 45px;
-      border-radius: 8px;
-    }
-    .form-group {
-      margin-bottom: 20px;
-      text-align: left;
-    }
-    .form-group label {
-      display: block;
-      margin-bottom: 8px;
-      font-weight: 500;
-      color: var(--charcoal);
-    }
-    .form-control {
-      width: 100%;
-      padding: 12px;
-      border: 2px solid rgba(56, 189, 248, 0.2);
-      border-radius: 12px;
-      font-family: var(--font-body);
-      font-size: 1rem;
-      transition: var(--transition);
-    }
-    .form-control:focus {
-      outline: none;
-      border-color: var(--primary);
-    }
-    .auth-footer-text {
-      margin-top: 20px;
-      color: var(--slate-text);
-      font-size: 0.95rem;
-    }
-    .auth-footer-text a {
-      color: var(--primary);
-      font-weight: 600;
-    }
-    .auth-footer-text a:hover {
-      text-decoration: underline;
-    }
-  </style>
-</head>
-<body>
-
-  <!-- Navbar -->
-  <nav class="navbar">
-    <a href="index.html" class="nav-brand">
-      <img src="logo.png" alt="PAWSTAY Logo" style="height: 40px; width: auto; border-radius: 8px;">
-      PAWSTAY
-    </a>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="home2.html">Home 2</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="gallery.html">Gallery</a></li>
-      <li><a href="resources.html">Resources</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a href="login.html" class="active">Login</a></li>
-    </ul>
-  </nav>
-
-  <!-- Login Area -->
-  <main class="auth-container">
-    <div class="auth-card">
-      <div class="auth-logo">
-        <img src="logo.png" alt="PAWSTAY Logo">
-        PAWSTAY
-      </div>
-      <h2 style="font-family: var(--font-heading); margin-bottom: 25px;">Welcome Back! 👋</h2>
-      
-      <form id="login-form">
-        <div class="form-group">
-          <label for="l-email">Email Address</label>
-          <input type="email" id="l-email" class="form-control" placeholder="e.g. sarah@example.com" required>
-        </div>
-
-        <div class="form-group">
-          <label for="l-pass">Password</label>
-          <input type="password" id="l-pass" class="form-control" placeholder="••••••••" required>
-        </div>
-
-        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Log In 🐾</button>
-      </form>
-
-      <p class="auth-footer-text">Don't have a client account? <a href="signup.html">Create one now</a></p>
-    </div>
-  </main>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="footer-grid" style="margin-bottom:0;">
-      <div style="text-align:center; width:100%; grid-column: 1 / -1;">
-        <p>&copy; 2026 PAWSTAY Facility. All rights reserved.</p>
-      </div>
-    </div>
-  </footer>
-
+  <title>PawPalace | Pet Parent Login</title>
+  
+  <!-- Tailwind CSS 3+ CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    document.getElementById('login-form').addEventListener('submit', (e) => {
-      e.preventDefault();
-      // Set simple auth flag in localStorage
-      localStorage.setItem('isAuthenticated', 'true');
-      alert("Successfully logged in!");
-      window.location.href = "dashboard.html";
-    });
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              50: '#f8fafc',
+              100: '#f1f5f9',
+              200: '#e2e8f0',
+              300: '#cbd5e1',
+              400: '#94a3b8',
+              500: '#64748b',
+              600: '#475569',
+              700: '#334155',
+              800: '#1e293b',
+              900: '#0f172a',
+              950: '#020617',
+            },
+            skyblue: {
+              DEFAULT: '#38bdf8',
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              200: '#bae6fd',
+              300: '#7dd3fc',
+              400: '#38bdf8',
+              500: '#0ea5e9',
+              600: '#0284c7',
+            },
+            cream: {
+              DEFAULT: '#fffdf8',
+              50: '#fffbf0',
+              100: '#fffdf8',
+            }
+          },
+          fontFamily: {
+            sans: ['Outfit', 'sans-serif'],
+            display: ['Fredoka', 'sans-serif'],
+          }
+        }
+      }
+    }
   </script>
 
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/custom.css">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gradient-to-br from-skyblue-50 via-cream to-skyblue-100 dark:from-navy-950 dark:via-navy-900 dark:to-navy-950 min-h-screen flex items-center justify-center p-4 relative font-sans text-navy-900 dark:text-navy-50 transition-colors duration-300">
+
+  <!-- Floating Utility Triggers -->
+  <div class="absolute top-6 right-6 flex items-center gap-3">
+    <button class="rtl-toggle-btn text-xs font-semibold px-2 py-1 rounded bg-white/80 dark:bg-navy-800 border border-slate-200 dark:border-navy-700 shadow-sm"><span class="rtl-text">RTL</span></button>
+    <button class="theme-toggle-btn w-9 h-9 rounded-full bg-white/80 dark:bg-navy-800 border border-slate-200 dark:border-navy-700 shadow-sm flex items-center justify-center">
+      <i class="fa-solid fa-moon"></i>
+    </button>
+  </div>
+
+  <div class="w-full max-w-md" id="login-container">
+    <!-- Clickable Logo -->
+    <div class="text-center mb-8">
+      <a href="index.html" class="inline-flex items-center gap-2 group">
+        <div class="w-12 h-12 rounded-full bg-skyblue flex items-center justify-center text-white text-2xl shadow-md group-hover:scale-110 transition-transform">
+          <i class="fa-solid fa-paw"></i>
+        </div>
+        <span class="font-display text-3xl font-bold tracking-tight text-navy-900 dark:text-white">Paw<span class="text-skyblue">Palace</span></span>
+      </a>
+      <p class="text-sm text-slate-500 mt-2">Welcome back, Pet Parent! Please log in.</p>
+    </div>
+
+    <!-- Login Panel Card -->
+    <div class="glass-card p-8 rounded-3xl shadow-2xl dark:bg-navy-900/60">
+      <form id="parent-login-form" class="space-y-6">
+        <!-- Email Input -->
+        <div>
+          <label for="login-email" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1">Email Address</label>
+          <div class="relative">
+            <span class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"><i class="fa-solid fa-envelope"></i></span>
+            <input type="email" id="login-email" class="w-full bg-white dark:bg-navy-800 border border-slate-200 dark:border-navy-700 rounded-xl pl-11 pr-4 py-3 text-sm focus:outline-none focus:border-skyblue dark:text-white" placeholder="parent@example.com">
+          </div>
+        </div>
+
+        <!-- Password Input -->
+        <div>
+          <div class="flex justify-between items-center mb-1">
+            <label for="login-password" class="block text-xs font-semibold uppercase tracking-wider text-slate-500">Password</label>
+            <a href="#" class="text-xs text-skyblue hover:underline">Forgot Password?</a>
+          </div>
+          <div class="relative">
+            <span class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"><i class="fa-solid fa-lock"></i></span>
+            <input type="password" id="login-password" class="w-full bg-white dark:bg-navy-800 border border-slate-200 dark:border-navy-700 rounded-xl pl-11 pr-4 py-3 text-sm focus:outline-none focus:border-skyblue dark:text-white" placeholder="••••••••">
+          </div>
+        </div>
+
+        <!-- Keep me logged in -->
+        <div class="flex items-center justify-between">
+          <label class="flex items-center gap-2 text-xs text-slate-500 cursor-pointer">
+            <input type="checkbox" class="rounded border-slate-300 dark:border-navy-700 text-skyblue focus:ring-skyblue"> Remember Me
+          </label>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="w-full bg-skyblue hover:bg-skyblue-600 text-white font-bold py-3.5 rounded-xl shadow-md transition-all flex items-center justify-center gap-2">
+          Log In <i class="fa-solid fa-arrow-right-to-bracket"></i>
+        </button>
+      </form>
+
+      <!-- Divider -->
+      <div class="relative flex py-5 items-center">
+        <div class="flex-grow border-t border-slate-200 dark:border-navy-800"></div>
+        <span class="flex-shrink mx-4 text-xs text-slate-400 uppercase">Don't have an account?</span>
+        <div class="flex-grow border-t border-slate-200 dark:border-navy-800"></div>
+      </div>
+
+      <!-- Registration link -->
+      <a href="signup.html" class="w-full border border-slate-300 dark:border-navy-700 text-slate-700 dark:text-navy-200 text-center font-bold py-3.5 rounded-xl block hover:bg-slate-100 dark:hover:bg-navy-800 transition-colors text-sm">
+        Register Your Pet
+      </a>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <!-- Dedicated Login Script -->
+  <script>
+    document.getElementById('parent-login-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = document.getElementById('login-email');
+      const password = document.getElementById('login-password');
+      
+      // Reset errors
+      document.querySelectorAll('.error-msg').forEach(el => el.textContent = '');
+
+      let isValid = true;
+      if (!email.value.trim() || !validateEmail(email.value)) {
+        showError(email, 'Please enter a valid email address');
+        isValid = false;
+      }
+      if (!password.value.trim() || password.value.length < 6) {
+        showError(password, 'Password must be at least 6 characters');
+        isValid = false;
+      }
+
+      if (isValid) {
+        // Mock successful login redirection to Dashboard
+        window.location.href = 'dashboard.html';
+      }
+    });
+
+    function validateEmail(email) {
+      const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      return re.test(String(email).toLowerCase());
+    }
+
+    function showError(inputEl, msg) {
+      const container = inputEl.parentElement.parentElement;
+      let errorEl = container.querySelector('.error-msg');
+      if (!errorEl) {
+        errorEl = document.createElement('p');
+        errorEl.className = 'error-msg text-red-500 text-xs mt-1';
+        container.appendChild(errorEl);
+      }
+      errorEl.textContent = msg;
+    }
+  </script>
 </body>
 </html>

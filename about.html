@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PawPalace | About Our Premium Dog Care Facility</title>
+  <meta name="description"
+    content="Read about our values, our company history, our certified staff, and how we participate in community dog welfare programs.">
+
+  <!-- Tailwind CSS 3+ CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              50: '#f8fafc',
+              100: '#f1f5f9',
+              200: '#e2e8f0',
+              300: '#cbd5e1',
+              400: '#94a3b8',
+              500: '#64748b',
+              600: '#475569',
+              700: '#334155',
+              800: '#1e293b',
+              900: '#0f172a',
+              950: '#020617',
+            },
+            skyblue: {
+              DEFAULT: '#38bdf8',
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              200: '#bae6fd',
+              300: '#7dd3fc',
+              400: '#38bdf8',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              700: '#0369a1',
+              800: '#075985',
+              900: '#0c4a6e',
+            },
+            emeraldgreen: {
+              DEFAULT: '#10b981',
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              200: '#a7f3d0',
+              300: '#6ee7b7',
+              400: '#34d399',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+            },
+            cream: {
+              DEFAULT: '#fffdf8',
+              50: '#fffbf0',
+              100: '#fffdf8',
+              200: '#fef3c7',
+              300: '#fde68a',
+            }
+          },
+          fontFamily: {
+            sans: ['Outfit', 'sans-serif'],
+            display: ['Fredoka', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/custom.css">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- AOS (Animate on Scroll) -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+
+<body class="bg-cream font-sans text-navy-900 dark:bg-navy-950 dark:text-navy-50 transition-colors duration-300">
+
+  <!-- Scroll To Top Button -->
+  <button id="scroll-to-top"
+    class="fixed bottom-6 right-6 z-50 bg-skyblue hover:bg-skyblue-600 text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center focus:outline-none transition-all duration-300">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Header Section -->
+  <header
+    class="sticky top-0 z-40 w-full transition-all duration-300 glass-card bg-white/80 dark:bg-navy-900/80 shadow-sm">
+    <!-- Main Navigation Menu -->
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center gap-2 group">
+        <div
+          class="w-10 h-10 rounded-full bg-skyblue flex items-center justify-center text-white text-xl shadow-md group-hover:scale-110 transition-transform">
+          <i class="fa-solid fa-paw"></i>
+        </div>
+        <span class="font-display text-2xl font-bold tracking-tight text-navy-900 dark:text-white">Paw<span
+            class="text-skyblue">Palace</span></span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <div class="hidden lg:flex items-center gap-8 font-medium">
+        <a href="index.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Home
+          1</a>
+        <a href="home2.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Home
+          2</a>
+        <a href="about.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">About
+          Us</a>
+        <a href="services.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Services</a>
+        <a href="blog.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Blog</a>
+        <a href="contact.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Contact</a>
+        <a href="dashboard.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Dashboard</a>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="hidden lg:flex items-center gap-4">
+        <!-- RTL & Theme Toggles -->
+        <button
+          class="rtl-toggle-btn w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-navy-800 dark:hover:bg-navy-700 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-navy-700 shadow-sm flex items-center justify-center text-xs font-bold"><span
+            class="rtl-text">RTL</span></button>
+        <button
+          class="theme-toggle-btn w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-navy-800 dark:hover:bg-navy-700 flex items-center justify-center shadow-sm">
+          <i class="fa-solid fa-moon text-slate-700 dark:text-slate-300"></i>
+        </button>
+        <a href="signup.html"
+          class="bg-skyblue hover:bg-skyblue-600 text-white px-5 py-2.5 rounded-full font-semibold shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">Signup</a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button id="mobile-menu-btn" class="lg:hidden text-navy-800 dark:text-white focus:outline-none"
+        aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars text-2xl"></i>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu"
+      class="hidden lg:hidden bg-white/95 dark:bg-navy-900/95 border-t border-slate-100 dark:border-navy-800 transition-all duration-300 absolute left-0 w-full py-6 px-4 shadow-xl">
+      <div class="flex flex-col gap-4 font-medium">
+        <a href="index.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">Home
+          1</a>
+        <a href="home2.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">Home
+          2</a>
+        <a href="about.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">About
+          Us</a>
+        <a href="services.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">Services</a>
+        <a href="blog.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">Blog</a>
+        <a href="contact.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">Contact</a>
+        <a href="dashboard.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">Dashboard</a>
+        <div class="flex flex-wrap gap-4 pt-4">
+          <!-- RTL & Theme Mobile Toggles -->
+          <div class="flex items-center gap-3 w-full pb-2 border-b border-slate-100 dark:border-navy-800">
+            <button
+              class="rtl-toggle-btn w-9 h-9 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-navy-700 shadow-sm flex items-center justify-center text-xs font-bold"><span
+                class="rtl-text">RTL</span></button>
+            <button
+              class="theme-toggle-btn w-9 h-9 rounded-full bg-slate-100 dark:bg-navy-800 flex items-center justify-center shadow-sm">
+              <i class="fa-solid fa-moon text-slate-700 dark:text-slate-300"></i>
+            </button>
+          </div>
+          <a href="signup.html"
+            class="flex-1 text-center bg-skyblue py-2.5 rounded-full text-white font-semibold">Signup</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative py-28 lg:py-40 text-center overflow-hidden">
+    <!-- Background Image -->
+    <img src="https://images.pexels.com/photos/7506572/pexels-photo-7506572.jpeg" alt="Happy dogs playing at PawPalace"
+      class="absolute inset-0 w-full h-full object-cover object-center">
+    <!-- Dark Overlay -->
+    <div class="absolute inset-0 bg-gradient-to-b from-navy-950/75 via-navy-900/65 to-navy-950/80"></div>
+
+    <!-- Content -->
+    <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8" data-aos="zoom-in">
+      <span
+        class="inline-flex items-center gap-2 bg-skyblue/20 border border-skyblue/40 backdrop-blur-sm text-skyblue font-semibold tracking-wider uppercase text-xs px-4 py-1.5 rounded-full mb-6">
+        <i class="fa-solid fa-paw"></i> Our Story &amp; Legacy
+      </span>
+      <h1
+        class="text-4xl sm:text-5xl lg:text-6xl font-display font-extrabold text-white mb-6 leading-tight drop-shadow-lg">
+        About <span class="text-skyblue">PawPalace</span>
+      </h1>
+      <p class="text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto">
+        Founded in 2018, we set out with a simple mission: to create a space that feels like a loving home for every
+        dog, paired with the safety protocols of a premier veterinary hospital.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- Company Story -->
+  <section class="py-20 bg-white dark:bg-navy-900 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div data-aos="fade-right">
+          <h2 class="text-3xl font-display font-bold text-navy-900 dark:text-white mb-6">A Concept Born From Pure Love
+          </h2>
+          <p class="text-slate-600 dark:text-navy-300 mb-4 leading-relaxed">
+            Our founder, after struggling to find a boarding facility that offered live webcam feeds and true veterinary
+            oversight for her elder retriever, decided to build it herself.
+          </p>
+          <p class="text-slate-600 dark:text-navy-300 mb-6 leading-relaxed">
+            What started as a single play yard and four boarding suites has expanded into a state-of-the-art multi-acre
+            pet care center, serving over twelve thousand local dogs.
+          </p>
+          <!-- timeline bullets -->
+          <div class="space-y-4">
+            <div class="flex gap-4">
+              <span class="font-bold text-skyblue text-lg">2018</span>
+              <p class="text-sm text-slate-500">First facility opened in West London with 4 suites.</p>
+            </div>
+            <div class="flex gap-4">
+              <span class="font-bold text-skyblue text-lg">2021</span>
+              <p class="text-sm text-slate-500">Expanded play yards and launched 1080p webcam dashboard streaming.</p>
+            </div>
+            <div class="flex gap-4">
+              <span class="font-bold text-skyblue text-lg">2026</span>
+              <p class="text-sm text-slate-500">Recognized as the national gold standard in veterinary-supervised
+                daycare.</p>
+            </div>
+          </div>
+        </div>
+        <div class="relative" data-aos="fade-left">
+          <img src="https://images.pexels.com/photos/4148866/pexels-photo-4148866.jpeg"
+            alt="Dog handlers playing with dog" class="w-full rounded-[2rem] shadow-2xl object-cover h-[420px]">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Values -->
+  <section class="py-20 bg-cream-50 dark:bg-navy-950 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+        <span class="text-skyblue font-semibold tracking-wider uppercase text-sm block mb-2">Our Core Blueprint</span>
+        <h2 class="text-3xl font-display font-bold text-navy-900 dark:text-white mb-4">Values That Guide Our Pack</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Value 1 -->
+        <div
+          class="bg-white dark:bg-navy-900 p-8 rounded-3xl shadow-sm border border-slate-100 dark:border-navy-800 text-center"
+          data-aos="fade-up" data-aos-delay="100">
+          <div
+            class="w-14 h-14 rounded-2xl bg-skyblue/10 text-skyblue flex items-center justify-center text-xl mx-auto mb-6">
+            <i class="fa-solid fa-hand-holding-heart"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg mb-3 text-navy-900 dark:text-white">Unconditional Compassion</h3>
+          <p class="text-sm text-slate-500 leading-relaxed">We treat every dog with the patience, physical warmth, and
+            individual respect they deserve as family members.</p>
+        </div>
+        <!-- Value 2 -->
+        <div
+          class="bg-white dark:bg-navy-900 p-8 rounded-3xl shadow-sm border border-slate-100 dark:border-navy-800 text-center"
+          data-aos="fade-up" data-aos-delay="200">
+          <div
+            class="w-14 h-14 rounded-2xl bg-emeraldgreen/10 text-emeraldgreen flex items-center justify-center text-xl mx-auto mb-6">
+            <i class="fa-solid fa-eye"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg mb-3 text-navy-900 dark:text-white">Total Transparency</h3>
+          <p class="text-sm text-slate-500 leading-relaxed">No closed doors. Webcams let you see operations live, and
+            daily logs report every meal, nap, and yard play event.</p>
+        </div>
+        <!-- Value 3 -->
+        <div
+          class="bg-white dark:bg-navy-900 p-8 rounded-3xl shadow-sm border border-slate-100 dark:border-navy-800 text-center"
+          data-aos="fade-up" data-aos-delay="300">
+          <div
+            class="w-14 h-14 rounded-2xl bg-yellow-400/10 text-yellow-500 flex items-center justify-center text-xl mx-auto mb-6">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg mb-3 text-navy-900 dark:text-white">Continuous Training</h3>
+          <p class="text-sm text-slate-500 leading-relaxed">All staff undergo monthly behavior modification audits and
+            canine CPR refreshing courses to remain elite.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Meet the Team (Bio Showcase) -->
+  <section class="py-20 bg-white dark:bg-navy-900 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+        <span class="text-skyblue font-semibold tracking-wider uppercase text-sm block mb-2">Dedicated Caregivers</span>
+        <h2 class="text-3xl font-display font-bold text-navy-900 dark:text-white mb-4">Our Elite Staff Professionals
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Staff 1 -->
+        <div class="glass-card rounded-3xl overflow-hidden border border-slate-200 dark:border-navy-800 text-center p-6"
+          data-aos="fade-up" data-aos-delay="100">
+          <div class="w-32 h-32 rounded-full overflow-hidden mx-auto mb-6 border-4 border-skyblue">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=200"
+              alt="Clarissa" class="w-full h-full object-cover">
+          </div>
+          <h3 class="font-display font-bold text-lg text-navy-900 dark:text-white">Dr. Clarissa Vance</h3>
+          <span class="text-xs font-semibold text-skyblue uppercase block mb-3">Veterinary Supervisor</span>
+          <p class="text-sm text-slate-500 leading-relaxed">Clarissa audits all intake charts, ensures medical
+            administration safety, and manages sanitization protocols.</p>
+        </div>
+        <!-- Staff 2 -->
+        <div class="glass-card rounded-3xl overflow-hidden border border-slate-200 dark:border-navy-800 text-center p-6"
+          data-aos="fade-up" data-aos-delay="200">
+          <div class="w-32 h-32 rounded-full overflow-hidden mx-auto mb-6 border-4 border-skyblue">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=200"
+              alt="Marcus" class="w-full h-full object-cover">
+          </div>
+          <h3 class="font-display font-bold text-lg text-navy-900 dark:text-white">Marcus Sterling</h3>
+          <span class="text-xs font-semibold text-skyblue uppercase block mb-3">Canine Behavior Specialist</span>
+          <p class="text-sm text-slate-500 leading-relaxed">Marcus evaluates dogs before intake, designs custom
+            socialization maps, and manages group play dynamics.</p>
+        </div>
+        <!-- Staff 3 -->
+        <div class="glass-card rounded-3xl overflow-hidden border border-slate-200 dark:border-navy-800 text-center p-6"
+          data-aos="fade-up" data-aos-delay="300">
+          <div class="w-32 h-32 rounded-full overflow-hidden mx-auto mb-6 border-4 border-skyblue">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200"
+              alt="Eliza" class="w-full h-full object-cover">
+          </div>
+          <h3 class="font-display font-bold text-lg text-navy-900 dark:text-white">Eliza Thornton</h3>
+          <span class="text-xs font-semibold text-skyblue uppercase block mb-3">Master Groomer</span>
+          <p class="text-sm text-slate-500 leading-relaxed">Eliza has over 10 years experience styled cutting all
+            breeds. She specializes in calming nervous dogs during bath hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facility Tour -->
+  <section class="py-20 bg-cream-50 dark:bg-navy-950 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div data-aos="fade-right">
+          <span class="text-skyblue font-semibold tracking-wider uppercase text-sm block mb-2">Virtual
+            Walkthrough</span>
+          <h2 class="text-3xl font-display font-bold text-navy-900 dark:text-white mb-6">Take A Tour of Paw</h2>
+          <p class="text-slate-600 dark:text-navy-300 mb-6 leading-relaxed">
+            See our indoor soft-floored gymnasiums, pristine outdoor turf, filtered splash pools, private nap suites,
+            and grooming station through our video walkthrough.
+          </p>
+          <a href="contact.html"
+            class="inline-flex items-center gap-2 bg-skyblue hover:bg-skyblue-600 text-white font-bold px-6 py-3 rounded-full shadow-md">
+            Schedule An In-Person Tour <i class="fa-solid fa-calendar-days"></i>
+          </a>
+        </div>
+        <div class="relative" data-aos="fade-left">
+          <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white dark:border-navy-900 relative">
+            <img src="https://images.pexels.com/photos/11380178/pexels-photo-11380178.jpeg" alt="Play yards showcase"
+              class="w-full h-80 object-cover">
+            <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+              <button
+                class="w-16 h-16 bg-white/90 dark:bg-navy-900/90 text-skyblue rounded-full flex items-center justify-center text-xl shadow-lg hover:scale-110 transition-transform">
+                <i class="fa-solid fa-play ml-1"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications & Safety Standards -->
+  <section class="py-20 bg-white dark:bg-navy-900 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+        <span class="text-skyblue font-semibold tracking-wider uppercase text-sm block mb-2">Validated Quality
+          Control</span>
+        <h2 class="text-3xl font-display font-bold text-navy-900 dark:text-white mb-4">Our Professional Certifications
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div class="p-6 bg-cream-50 dark:bg-navy-800 rounded-2xl border border-slate-100 dark:border-navy-700"
+          data-aos="fade-up" data-aos-delay="100">
+          <div class="text-3xl text-skyblue mb-3"><i class="fa-solid fa-award"></i></div>
+          <h4 class="font-bold text-sm text-navy-900 dark:text-white">IPCSA Gold Member</h4>
+          <p class="text-xs text-slate-400 mt-1">Pet Care Standards Assoc.</p>
+        </div>
+        <div class="p-6 bg-cream-50 dark:bg-navy-800 rounded-2xl border border-slate-100 dark:border-navy-700"
+          data-aos="fade-up" data-aos-delay="200">
+          <div class="text-3xl text-skyblue mb-3"><i class="fa-solid fa-shield-halved"></i></div>
+          <h4 class="font-bold text-sm text-navy-900 dark:text-white">PACCC Certified</h4>
+          <p class="text-xs text-slate-400 mt-1">Professional Animal Care</p>
+        </div>
+        <div class="p-6 bg-cream-50 dark:bg-navy-800 rounded-2xl border border-slate-100 dark:border-navy-700"
+          data-aos="fade-up" data-aos-delay="300">
+          <div class="text-3xl text-skyblue mb-3"><i class="fa-solid fa-briefcase-medical"></i></div>
+          <h4 class="font-bold text-sm text-navy-900 dark:text-white">CPR & First Aid</h4>
+          <p class="text-xs text-slate-400 mt-1">100% Canine Certified Staff</p>
+        </div>
+        <div class="p-6 bg-cream-50 dark:bg-navy-800 rounded-2xl border border-slate-100 dark:border-navy-700"
+          data-aos="fade-up" data-aos-delay="400">
+          <div class="text-3xl text-skyblue mb-3"><i class="fa-solid fa-check-double"></i></div>
+          <h4 class="font-bold text-sm text-navy-900 dark:text-white">ISO 9001 Sanitized</h4>
+          <p class="text-xs text-slate-400 mt-1">Hospital-Grade Cleanliness</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community Involvement -->
+  <section class="py-20 bg-cream-50 dark:bg-navy-950 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div class="order-2 lg:order-1 relative" data-aos="fade-right">
+          <img src="https://images.pexels.com/photos/8530860/pexels-photo-8530860.jpeg" alt="Dogs in shelter"
+            class="w-full rounded-[2rem] shadow-2xl object-cover h-[380px]">
+        </div>
+        <div class="order-1 lg:order-2" data-aos="fade-left">
+          <span class="text-skyblue font-semibold tracking-wider uppercase text-sm block mb-2">Giving Back To
+            Tails</span>
+          <h2 class="text-3xl font-display font-bold text-navy-900 dark:text-white mb-6">Community Support & Welfare
+          </h2>
+          <p class="text-slate-600 dark:text-navy-300 mb-6 leading-relaxed">
+            We believe every dog deserves royalty status, including shelter pets. PawPalace donates 5% of monthly net
+            membership profits directly to local dog rescue charities.
+          </p>
+          <ul class="space-y-3 mb-6">
+            <li class="flex items-center gap-2 text-slate-700 dark:text-navy-200"><i
+                class="fa-solid fa-circle-arrow-right text-skyblue"></i> Monthly shelter food supply sponsorships</li>
+            <li class="flex items-center gap-2 text-slate-700 dark:text-navy-200"><i
+                class="fa-solid fa-circle-arrow-right text-skyblue"></i> Complimentary grooming for foster dogs before
+              adoption events</li>
+            <li class="flex items-center gap-2 text-slate-700 dark:text-navy-200"><i
+                class="fa-solid fa-circle-arrow-right text-skyblue"></i> Disaster relief transport support</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="bg-navy-900 text-white pt-16 pb-8 border-t border-slate-800 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        <!-- Brand & Description -->
+        <div>
+          <a href="index.html" class="flex items-center gap-2 mb-6">
+            <div class="w-8 h-8 rounded-full bg-skyblue flex items-center justify-center text-white">
+              <i class="fa-solid fa-paw"></i>
+            </div>
+            <span class="font-display text-xl font-bold tracking-tight text-white">Paw<span
+                class="text-skyblue">Palace</span></span>
+          </a>
+          <p class="text-sm text-slate-400 leading-relaxed mb-6">
+            Five-star resort hospitality offering premium supervised daycare, overnight boarding suites, professional
+            grooming, and direct webcam monitoring.
+          </p>
+          <div class="flex gap-4">
+            <a href="#"
+              class="w-8 h-8 rounded-full bg-slate-800 hover:bg-skyblue hover:text-white text-slate-400 flex items-center justify-center transition-colors"><i
+                class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"
+              class="w-8 h-8 rounded-full bg-slate-800 hover:bg-skyblue hover:text-white text-slate-400 flex items-center justify-center transition-colors"><i
+                class="fa-brands fa-instagram"></i></a>
+            <a href="#"
+              class="w-8 h-8 rounded-full bg-slate-800 hover:bg-skyblue hover:text-white text-slate-400 flex items-center justify-center transition-colors"><i
+                class="fa-brands fa-twitter"></i></a>
+            <a href="#"
+              class="w-8 h-8 rounded-full bg-slate-800 hover:bg-skyblue hover:text-white text-slate-400 flex items-center justify-center transition-colors"><i
+                class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-bold text-lg mb-6 border-l-4 border-skyblue pl-3">Quick Links</h4>
+          <ul class="space-y-3 text-sm text-slate-400">
+            <li><a href="index.html" class="hover:text-white transition-colors">Home 1</a></li>
+            <li><a href="home2.html" class="hover:text-white transition-colors">Home 2</a></li>
+            <li><a href="about.html" class="hover:text-white transition-colors">About Us</a></li>
+            <li><a href="blog.html" class="hover:text-white transition-colors">Blog & Resources</a></li>
+            <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div>
+          <h4 class="font-bold text-lg mb-6 border-l-4 border-skyblue pl-3">Our Services</h4>
+          <ul class="space-y-3 text-sm text-slate-400">
+            <li><a href="services.html" class="hover:text-white transition-colors">Daycare Playgroup</a></li>
+            <li><a href="services.html" class="hover:text-white transition-colors">Luxury Suite Boarding</a></li>
+            <li><a href="services.html" class="hover:text-white transition-colors">Grooming & Bubble Spa</a></li>
+            <li><a href="services.html" class="hover:text-white transition-colors">Puppy Socialization</a></li>
+            <li><a href="services.html" class="hover:text-white transition-colors">Pet Taxi Transportation</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Newsletter -->
+        <div>
+          <h4 class="font-bold text-lg mb-6 border-l-4 border-skyblue pl-3">Get in Touch</h4>
+          <p class="text-sm text-slate-400 mb-3"><i
+              class="fa-solid fa-location-dot text-skyblue mr-2 rtl:ml-2 rtl:mr-0"></i> 101 Royal Canine Lane, London,
+            UK</p>
+          <p class="text-sm text-slate-400 mb-3"><i
+              class="fa-solid fa-envelope text-skyblue mr-2 rtl:ml-2 rtl:mr-0"></i> info@Paw.co.uk</p>
+          <p class="text-sm text-slate-400 mb-6"><i class="fa-solid fa-phone text-skyblue mr-2 rtl:ml-2 rtl:mr-0"></i>
+            Emergency: (555) 343-7297</p>
+
+          <h5 class="text-xs uppercase font-bold text-slate-400 mb-3 tracking-wider">Join Our Newsletter</h5>
+          <form class="flex gap-2">
+            <input type="email" placeholder="Your Email"
+              class="bg-slate-800 border border-slate-700 text-sm text-white rounded-lg px-3 py-2 w-full focus:outline-none focus:border-skyblue"
+              required>
+            <button type="submit"
+              class="bg-skyblue hover:bg-skyblue-600 text-white rounded-lg px-4 flex items-center justify-center"><i
+                class="fa-solid fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div
+        class="pt-8 border-t border-slate-800 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-4">
+        <span>&copy; 2026 PawPalace. All Rights Reserved.</span>
+        <div class="flex gap-4">
+          <a href="#" class="hover:underline">Privacy Policy</a>
+          <a href="#" class="hover:underline">Terms of Service</a>
+          <a href="#" class="hover:underline">Vaccination Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AOS Scripts -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      once: true,
+      duration: 800
+    });
+  </script>
+  <!-- Main Script -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>
