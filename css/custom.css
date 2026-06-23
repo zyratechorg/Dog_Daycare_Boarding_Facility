@@ -80,3 +80,21 @@ html {
 .live-pulse {
   animation: webcam-pulse 2s infinite ease-in-out;
 }
+
+/* Global paragraph scaling for improved readability */
+p {
+  font-size: 1.0625rem; /* ~17px instead of 16px */
+  line-height: 1.625;
+}
+p.text-xs {
+  font-size: 0.8125rem !important; /* ~13px instead of 12px */
+  line-height: 1.5 !important;
+}
+p.text-sm {
+  font-size: 0.9375rem !important; /* ~15px instead of 14px */
+  line-height: 1.6 !important;
+}
+p.text-lg {
+  font-size: 1.1875rem !important; /* ~19px instead of 18px */
+  line-height: 1.7 !important;
+}
