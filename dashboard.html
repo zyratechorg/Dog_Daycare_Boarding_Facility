@@ -72,13 +72,21 @@
   <!-- Navbar -->
   <header class="sticky top-0 z-40 w-full glass-card bg-white/80 dark:bg-navy-900/80 shadow-sm">
     <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-3 sm:py-4 flex items-center justify-between">
-      <!-- Logo (always top-left) -->
-      <a href="index.html" class="flex items-center gap-1.5 sm:gap-2 group">
-        <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-skyblue flex items-center justify-center text-white text-base sm:text-xl shadow-md group-hover:scale-110 transition-transform">
-          <i class="fa-solid fa-paw"></i>
-        </div>
-        <span class="font-display text-lg sm:text-2xl font-bold tracking-tight text-navy-900 dark:text-white">Paw<span class="text-skyblue">Palace</span></span>
-      </a>
+      <!-- Left Controls: Hamburger Menu & Logo -->
+      <div class="flex items-center gap-2.5 sm:gap-4">
+        <!-- Sidebar Toggle Button (Mobile/Tablet Only) -->
+        <button id="sidebar-float-btn" class="lg:hidden text-navy-800 dark:text-white hover:text-skyblue dark:hover:text-skyblue transition-colors focus:outline-none flex items-center justify-center" aria-label="Toggle sidebar">
+          <i class="fa-solid fa-bars text-xl"></i>
+        </button>
+
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center gap-1.5 sm:gap-2 group">
+          <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-skyblue flex items-center justify-center text-white text-base sm:text-xl shadow-md group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-paw"></i>
+          </div>
+          <span class="font-display text-lg sm:text-2xl font-bold tracking-tight text-navy-900 dark:text-white">Paw<span class="text-skyblue">Palace</span></span>
+        </a>
+      </div>
 
       <!-- Quick user control -->
       <div class="flex items-center gap-2 sm:gap-4">
@@ -98,7 +106,7 @@
   </header>
 
   <!-- Dashboard Layout -->
-  <div class="flex flex-1">
+  <div class="flex flex-1 w-full">
 
     <!-- Fixed Full-Height Left Sidebar -->
     <aside id="sidebar-menu" class="fixed left-0 top-[73px] w-64 h-[calc(100vh-73px)] bg-navy-900 dark:bg-navy-950 overflow-y-auto z-30 border-r border-white/5 shadow-2xl flex flex-col transition-transform duration-300 -translate-x-full lg:translate-x-0">
@@ -141,7 +149,7 @@
     </aside>
 
     <!-- Dashboard Main Area -->
-    <main class="flex-grow lg:ml-64 px-4 sm:px-8 py-8 space-y-8">
+    <main class="flex-grow lg:ml-64 px-4 sm:px-8 py-8 space-y-8 min-w-0 w-full lg:w-auto">
       
       <!-- VIEW 1: OVERVIEW -->
       <section id="view-overview" class="tab-view space-y-8">
@@ -600,10 +608,7 @@
   </div> <!-- end dashboard layout -->
 
   <script src="js/main.js"></script>
-  <!-- Floating sidebar open button (mobile/tablet only) -->
-  <button id="sidebar-float-btn" class="lg:hidden fixed left-0 top-1/2 -translate-y-1/2 z-50 bg-navy-900 dark:bg-navy-950 text-white w-7 h-14 rounded-r-xl flex items-center justify-center shadow-lg border border-white/10 hover:bg-skyblue transition-colors" aria-label="Open sidebar">
-    <i class="fa-solid fa-chevron-right text-xs"></i>
-  </button>
+
 
   <!-- Simple Sidebar Tab View Switcher -->
   <script>
@@ -640,23 +645,37 @@
       }
     }
 
-    // Mobile Sidebar Toggle — float button opens, close button inside sidebar closes
+    // Mobile Sidebar Toggle — header hamburger button toggles sidebar, close button inside sidebar closes it
     const sidebarFloatBtn = document.getElementById('sidebar-float-btn');
     const sidebarCloseBtn = document.getElementById('sidebar-close-btn');
     const sidebarMenu = document.getElementById('sidebar-menu');
 
     function openSidebar() {
       sidebarMenu.classList.remove('-translate-x-full');
-      sidebarFloatBtn.classList.add('hidden');
+      const icon = sidebarFloatBtn.querySelector('i');
+      if (icon) {
+        icon.className = 'fa-solid fa-xmark text-xl';
+      }
     }
 
     function closeSidebar() {
       sidebarMenu.classList.add('-translate-x-full');
-      sidebarFloatBtn.classList.remove('hidden');
+      const icon = sidebarFloatBtn.querySelector('i');
+      if (icon) {
+        icon.className = 'fa-solid fa-bars text-xl';
+      }
+    }
+
+    function toggleSidebar() {
+      if (sidebarMenu.classList.contains('-translate-x-full')) {
+        openSidebar();
+      } else {
+        closeSidebar();
+      }
     }
 
     if (sidebarFloatBtn && sidebarMenu) {
-      sidebarFloatBtn.addEventListener('click', openSidebar);
+      sidebarFloatBtn.addEventListener('click', toggleSidebar);
     }
     if (sidebarCloseBtn && sidebarMenu) {
       sidebarCloseBtn.addEventListener('click', closeSidebar);
