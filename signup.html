@@ -42,6 +42,17 @@
               DEFAULT: '#fffdf8',
               50: '#fffbf0',
               100: '#fffdf8',
+            },
+            emeraldgreen: {
+              DEFAULT: '#10b981',
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              200: '#a7f3d0',
+              300: '#6ee7b7',
+              400: '#34d399',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
             }
           },
           fontFamily: {
@@ -130,6 +141,12 @@
               </span>
             </div>
           </div>
+          <div>
+            <label class="flex items-center gap-3 text-xs text-slate-500 cursor-pointer">
+              <input type="checkbox" id="terms-chk" class="rounded border-slate-300 dark:border-navy-700 text-skyblue focus:ring-skyblue">
+              <span>I agree to the <a href="#" class="text-skyblue hover:underline font-semibold" onclick="event.stopPropagation()">Terms & Conditions</a> of PawPalace.</span>
+            </label>
+          </div>
           <button type="button" id="next-to-step2" class="w-full bg-skyblue hover:bg-skyblue-600 text-white font-bold py-3.5 rounded-xl shadow-md transition-all flex items-center justify-center gap-2">
             Next: Pet Details <i class="fa-solid fa-arrow-right"></i>
           </button>
@@ -189,12 +206,7 @@
               <span>I confirm my dog is up-to-date on Rabies, DHPP, and Bordetella vaccinations.</span>
             </label>
           </div>
-          <div>
-            <label class="flex items-center gap-3 text-xs text-slate-500 cursor-pointer">
-              <input type="checkbox" id="terms-chk" class="rounded border-slate-300 dark:border-navy-700 text-skyblue focus:ring-skyblue">
-              <span>I agree to the <a href="#" class="text-skyblue hover:underline font-semibold" onclick="event.stopPropagation()">Terms & Conditions</a> of PawPalace.</span>
-            </label>
-          </div>
+
 
           <div class="flex gap-4">
             <button type="button" id="prev-to-step1" class="flex-1 border border-slate-300 dark:border-navy-700 text-slate-700 dark:text-navy-200 font-bold py-3.5 rounded-xl transition-all text-sm flex items-center justify-center gap-2">
@@ -273,6 +285,7 @@
       const phone = document.getElementById('owner-phone');
       const password = document.getElementById('owner-password');
       const confirmPass = document.getElementById('owner-confirm-password');
+      const termsChkBx = document.getElementById('terms-chk');
 
       let isValid = true;
       if (!name.value.trim()) {
@@ -293,6 +306,10 @@
       }
       if (password.value !== confirmPass.value) {
         showError(confirmPass, 'Passwords do not match');
+        isValid = false;
+      }
+      if (!termsChkBx.checked) {
+        showError(termsChkBx, 'You must agree to the terms');
         isValid = false;
       }
 

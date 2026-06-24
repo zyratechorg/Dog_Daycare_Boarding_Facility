@@ -10,6 +10,12 @@ body {
   overflow-x: clip;
 }
 
+/* Dashboard page: allow inner containers to scroll horizontally */
+html.dashboard-page,
+html.dashboard-page body {
+  overflow-x: hidden;
+}
+
 html {
   scroll-behavior: smooth;
 }
