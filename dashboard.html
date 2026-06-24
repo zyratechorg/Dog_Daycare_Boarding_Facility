@@ -71,26 +71,26 @@
 
   <!-- Navbar -->
   <header class="sticky top-0 z-40 w-full glass-card bg-white/80 dark:bg-navy-900/80 shadow-sm">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-3 sm:py-4 flex items-center justify-between">
       <!-- Logo (always top-left) -->
-      <a href="index.html" class="flex items-center gap-2 group">
-        <div class="w-10 h-10 rounded-full bg-skyblue flex items-center justify-center text-white text-xl shadow-md group-hover:scale-110 transition-transform">
+      <a href="index.html" class="flex items-center gap-1.5 sm:gap-2 group">
+        <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-skyblue flex items-center justify-center text-white text-base sm:text-xl shadow-md group-hover:scale-110 transition-transform">
           <i class="fa-solid fa-paw"></i>
         </div>
-        <span class="font-display text-2xl font-bold tracking-tight text-navy-900 dark:text-white">Paw<span class="text-skyblue">Palace</span></span>
+        <span class="font-display text-lg sm:text-2xl font-bold tracking-tight text-navy-900 dark:text-white">Paw<span class="text-skyblue">Palace</span></span>
       </a>
 
       <!-- Quick user control -->
-      <div class="flex items-center gap-4">
+      <div class="flex items-center gap-2 sm:gap-4">
         <!-- Theme Toggle -->
-        <button class="theme-toggle-btn w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-navy-800 dark:hover:bg-navy-700 flex items-center justify-center">
-          <i class="fa-solid fa-moon text-slate-700 dark:text-slate-300"></i>
+        <button class="theme-toggle-btn w-7 h-7 sm:w-9 sm:h-9 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-navy-800 dark:hover:bg-navy-700 flex items-center justify-center">
+          <i class="fa-solid fa-moon text-slate-700 dark:text-slate-300 text-xs sm:text-base"></i>
         </button>
         <!-- RTL Toggle -->
-        <button class="rtl-toggle-btn w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-navy-800 dark:hover:bg-navy-700 flex items-center justify-center text-[10px] font-bold"><span class="rtl-text">RTL</span></button>
+        <button class="rtl-toggle-btn w-7 h-7 sm:w-9 sm:h-9 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-navy-800 dark:hover:bg-navy-700 flex items-center justify-center text-[9px] sm:text-[10px] font-bold"><span class="rtl-text">RTL</span></button>
         <!-- Profile Header -->
-        <div class="flex items-center gap-3">
-          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=100" alt="Pet Parent Sarah" class="w-9 h-9 rounded-full object-cover border border-skyblue">
+        <div class="flex items-center gap-2 sm:gap-3">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=100" alt="Pet Parent Sarah" class="w-7 h-7 sm:w-9 sm:h-9 rounded-full object-cover border border-skyblue">
           <span class="text-sm font-semibold hidden sm:inline">Sarah Jenkins</span>
         </div>
       </div>
@@ -447,40 +447,77 @@
           <div class="p-6 border-b border-slate-100 dark:border-navy-800">
             <h3 class="font-display font-bold text-lg text-navy-900 dark:text-white">Vaccination Records</h3>
           </div>
-          <div class="w-full overflow-x-auto">
-            <table class="min-w-max w-full text-left border-collapse text-sm">
+
+          <!-- Mobile card layout (hidden on sm+) -->
+          <div class="sm:hidden divide-y divide-slate-100 dark:divide-navy-800">
+            <div class="p-5 space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="font-bold text-navy-900 dark:text-white text-sm">Rabies</span>
+                <span class="text-xs bg-emeraldgreen/10 text-emeraldgreen font-semibold py-1 px-2.5 rounded-full">Compliant</span>
+              </div>
+              <div class="flex justify-between text-xs text-slate-500 dark:text-slate-400">
+                <span>Administered: <strong class="text-slate-700 dark:text-navy-200">Jan 12, 2025</strong></span>
+                <span>Expires: <strong class="text-slate-700 dark:text-navy-200">Jan 12, 2028</strong></span>
+              </div>
+            </div>
+            <div class="p-5 space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="font-bold text-navy-900 dark:text-white text-sm">DHPP</span>
+                <span class="text-xs bg-emeraldgreen/10 text-emeraldgreen font-semibold py-1 px-2.5 rounded-full">Compliant</span>
+              </div>
+              <div class="flex justify-between text-xs text-slate-500 dark:text-slate-400">
+                <span>Administered: <strong class="text-slate-700 dark:text-navy-200">Feb 20, 2026</strong></span>
+                <span>Expires: <strong class="text-slate-700 dark:text-navy-200">Feb 20, 2027</strong></span>
+              </div>
+            </div>
+            <div class="p-5 space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="font-bold text-navy-900 dark:text-white text-sm">Bordetella</span>
+                <span class="text-xs bg-amber-500/10 text-amber-500 font-semibold py-1 px-2.5 rounded-full">Expiring Soon</span>
+              </div>
+              <div class="flex justify-between text-xs text-slate-500 dark:text-slate-400">
+                <span>Administered: <strong class="text-slate-700 dark:text-navy-200">Jul 05, 2025</strong></span>
+                <span>Expires: <strong class="text-slate-700 dark:text-navy-200">Jul 05, 2026</strong></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Desktop table layout (hidden on mobile) -->
+          <div class="hidden sm:block w-full overflow-x-auto">
+            <table class="w-full text-left border-collapse text-sm">
               <thead>
                 <tr class="bg-slate-50 dark:bg-navy-800/50 text-slate-400 font-semibold text-xs uppercase">
-                  <th class="p-4 whitespace-nowrap">Vaccine</th>
-                  <th class="p-4 whitespace-nowrap">Date Administered</th>
-                  <th class="p-4 whitespace-nowrap">Expiration Date</th>
-                  <th class="p-4 whitespace-nowrap">Status</th>
+                  <th class="p-4">Vaccine</th>
+                  <th class="p-4">Date Administered</th>
+                  <th class="p-4">Expiration Date</th>
+                  <th class="p-4">Status</th>
                 </tr>
               </thead>
               <tbody class="divide-y divide-slate-100 dark:divide-navy-800 text-slate-700 dark:text-navy-300">
                 <tr>
-                  <td class="p-4 font-bold whitespace-nowrap">Rabies</td>
-                  <td class="p-4 whitespace-nowrap">Jan 12, 2025</td>
-                  <td class="p-4 whitespace-nowrap">Jan 12, 2028</td>
-                  <td class="p-4 text-emeraldgreen font-semibold whitespace-nowrap">Compliant</td>
+                  <td class="p-4 font-bold">Rabies</td>
+                  <td class="p-4">Jan 12, 2025</td>
+                  <td class="p-4">Jan 12, 2028</td>
+                  <td class="p-4 text-emeraldgreen font-semibold">Compliant</td>
                 </tr>
                 <tr>
-                  <td class="p-4 font-bold whitespace-nowrap">DHPP</td>
-                  <td class="p-4 whitespace-nowrap">Feb 20, 2026</td>
-                  <td class="p-4 whitespace-nowrap">Feb 20, 2027</td>
-                  <td class="p-4 text-emeraldgreen font-semibold whitespace-nowrap">Compliant</td>
+                  <td class="p-4 font-bold">DHPP</td>
+                  <td class="p-4">Feb 20, 2026</td>
+                  <td class="p-4">Feb 20, 2027</td>
+                  <td class="p-4 text-emeraldgreen font-semibold">Compliant</td>
                 </tr>
                 <tr>
-                  <td class="p-4 font-bold whitespace-nowrap">Bordetella</td>
-                  <td class="p-4 whitespace-nowrap">Jul 05, 2025</td>
-                  <td class="p-4 whitespace-nowrap">Jul 05, 2026</td>
-                  <td class="p-4 text-amber-500 font-semibold whitespace-nowrap">Expiring Soon</td>
+                  <td class="p-4 font-bold">Bordetella</td>
+                  <td class="p-4">Jul 05, 2025</td>
+                  <td class="p-4">Jul 05, 2026</td>
+                  <td class="p-4 text-amber-500 font-semibold">Expiring Soon</td>
                 </tr>
               </tbody>
             </table>
           </div>
         </div>
       </section>
+
 
       <!-- VIEW 6: BILLING -->
       <section id="view-billing" class="tab-view space-y-8 hidden">
