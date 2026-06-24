@@ -95,7 +95,7 @@
   <header
     class="sticky top-0 z-40 w-full transition-all duration-300 glass-card bg-white/80 dark:bg-navy-900/80 shadow-sm">
     <!-- Main Navigation Menu -->
-    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-4 xl:px-8 py-4 flex items-center justify-between">
       <!-- Logo -->
       <a href="index.html" class="flex items-center gap-2 group">
         <div
@@ -107,7 +107,7 @@
       </a>
 
       <!-- Desktop Nav Links -->
-      <div class="hidden lg:flex items-center gap-8 font-medium">
+      <div class="hidden lg:flex items-center lg:gap-4 xl:gap-8 font-medium">
         <a href="index.html"
           class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Home
           1</a>
@@ -128,7 +128,7 @@
       </div>
 
       <!-- Action Buttons -->
-      <div class="hidden lg:flex items-center gap-4">
+      <div class="hidden lg:flex items-center lg:gap-3 xl:gap-4">
         <!-- RTL & Theme Toggles -->
         <button
           class="rtl-toggle-btn w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-navy-800 dark:hover:bg-navy-700 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-navy-700 shadow-sm flex items-center justify-center text-xs font-bold"><span
@@ -202,7 +202,7 @@
         <h1 class="text-4xl sm:text-5xl lg:text-6xl font-display font-extrabold tracking-tight mb-6 leading-tight">
           Where Every Dog is Treated Like <span class="text-skyblue">Royalty</span>
         </h1>
-        <p class="text-lg text-navy-600 dark:text-navy-300 mb-8 max-w-xl">
+        <p class="text-lg text-navy-600 dark:text-navy-300 leading-relaxed mb-8 max-w-xl">
           PawPalace provides premium daycare, luxury overnight suites, professional grooming, and high-fidelity webcam
           feeds to keep your mind at ease.
         </p>
@@ -215,11 +215,11 @@
         <div
           class="relative z-10 rounded-[2.5rem] overflow-hidden border-8 border-white dark:border-navy-900 shadow-2xl">
           <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&q=80&w=800"
-            alt="Happy dogs playing together" class="w-full h-[450px] object-cover">
+            alt="Happy dogs playing together" class="w-full h-[300px] sm:h-[450px] object-cover">
         </div>
         <!-- Absolute badge -->
         <div
-          class="absolute -bottom-6 -left-6 z-20 bg-white dark:bg-navy-900 p-4 rounded-3xl shadow-xl flex items-center gap-3 border border-slate-100 dark:border-navy-800">
+          class="absolute -bottom-6 left-2 sm:-left-6 z-20 bg-white dark:bg-navy-900 p-4 rounded-3xl shadow-xl flex items-center gap-3 border border-slate-100 dark:border-navy-800">
           <div
             class="w-12 h-12 rounded-2xl bg-emeraldgreen/10 flex items-center justify-center text-emeraldgreen text-xl">
             <i class="fa-solid fa-heart-pulse"></i>
@@ -331,7 +331,7 @@
           </div>
           <!-- absolute decoration card -->
           <div
-            class="absolute -top-6 -right-6 bg-white dark:bg-navy-800 p-4 rounded-2xl shadow-lg border border-slate-100 dark:border-navy-700">
+            class="absolute -top-6 right-2 sm:-right-6 bg-white dark:bg-navy-800 p-4 rounded-2xl shadow-lg border border-slate-100 dark:border-navy-700">
             <span class="text-xs uppercase font-bold text-slate-400">Next Available Intake</span>
             <p class="text-sm font-bold text-emeraldgreen">Tomorrow morning, 7:00 AM</p>
           </div>
@@ -477,7 +477,7 @@
         <div class="relative" data-aos="fade-left">
           <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white dark:border-navy-900 relative">
             <img src="https://images.pexels.com/photos/9294701/pexels-photo-9294701.jpeg"
-              alt="Dog playing in yard webcam stream" class="w-full h-[380px] object-cover filter brightness-95">
+              alt="Dog playing in yard webcam stream" class="w-full aspect-video object-cover filter brightness-95">
             <!-- Overlay indicators -->
             <div
               class="absolute top-4 left-4 bg-black/60 text-white text-xs px-3 py-1.5 rounded-md flex items-center gap-2 font-mono">
@@ -694,11 +694,12 @@
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
         <!-- Brand & Description -->
         <div>
-          <a href="index.html" class="flex items-center gap-2 mb-6">
-            <div class="w-8 h-8 rounded-full bg-skyblue flex items-center justify-center text-white">
+          <a href="index.html" class="flex items-center gap-2 mb-6 group">
+            <div
+              class="w-10 h-10 rounded-full bg-skyblue flex items-center justify-center text-white text-xl shadow-md group-hover:scale-110 transition-transform">
               <i class="fa-solid fa-paw"></i>
             </div>
-            <span class="font-display text-xl font-bold tracking-tight text-navy-900 dark:text-white">Paw<span
+            <span class="font-display text-2xl font-bold tracking-tight text-navy-900 dark:text-white">Paw<span
                 class="text-skyblue">Palace</span></span>
           </a>
           <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed mb-6">
@@ -706,16 +707,16 @@
             grooming, and direct webcam monitoring.
           </p>
           <div class="flex gap-4">
-            <a href="#"
+            <a href="#" style="display: flex !important;"
               class="w-8 h-8 rounded-full bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center transition-colors"><i
                 class="fa-brands fa-facebook-f"></i></a>
-            <a href="#"
+            <a href="#" style="display: flex !important;"
               class="w-8 h-8 rounded-full bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center transition-colors"><i
                 class="fa-brands fa-instagram"></i></a>
-            <a href="#"
+            <a href="#" style="display: flex !important;"
               class="w-8 h-8 rounded-full bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center transition-colors"><i
                 class="fa-brands fa-twitter"></i></a>
-            <a href="#"
+            <a href="#" style="display: flex !important;"
               class="w-8 h-8 rounded-full bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center transition-colors"><i
                 class="fa-brands fa-youtube"></i></a>
           </div>

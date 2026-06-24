@@ -5,6 +5,11 @@
   --font-display: 'Fredoka', sans-serif;
 }
 
+html,
+body {
+  overflow-x: clip;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -128,3 +133,32 @@ a.bg-transparent:active,
 a[class*="bg-"]:active {
   transform: translateY(0) scale(0.97) !important;
 }
+
+/* Fix flex and inline-flex anchors and buttons being overridden by inline-block display rules */
+a.flex,
+button.flex {
+  display: flex !important;
+}
+
+a.inline-flex,
+button.inline-flex {
+  display: inline-flex !important;
+}
+
+/* Increase font contrast for blog excerpts and dates for accessibility */
+.blog-excerpt {
+  color: #334155 !important; /* text-slate-700 for high contrast body copy */
+}
+.dark .blog-excerpt {
+  color: #cbd5e1 !important; /* text-slate-300 */
+}
+
+.blog-card .text-slate-400,
+.blog-card .text-\[10px\] {
+  color: #475569 !important; /* text-slate-600 */
+}
+.dark .blog-card .text-slate-400,
+.dark .blog-card .text-\[10px\] {
+  color: #cbd5e1 !important; /* text-slate-300 */
+}
+
