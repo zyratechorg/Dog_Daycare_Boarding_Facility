@@ -1,14 +1,16 @@
 <!DOCTYPE html>
 <html lang="en" class="light">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PawPalace | Contact Our Dog Care Resort</title>
-  <meta name="description" content="Get in touch with PawPalace. Submit a callback request form, check our daily business hours, find our physical location, or contact our 24/7 emergency veterinarian line.">
-  
+  <meta name="description"
+    content="Get in touch with PawPalace. Submit a callback request form, check our daily business hours, find our physical location, or contact our 24/7 emergency veterinarian line.">
+
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  
+
   <!-- Tailwind CSS 3+ CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -73,102 +75,139 @@
 
   <!-- Custom Stylesheet -->
   <link rel="stylesheet" href="css/custom.css">
-  
+
   <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  
+
   <!-- AOS (Animate on Scroll) -->
   <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 </head>
+
 <body class="bg-cream font-sans text-navy-900 dark:bg-navy-950 dark:text-navy-50 transition-colors duration-300">
 
   <!-- Scroll To Top Button -->
-  <button id="scroll-to-top" class="fixed bottom-6 right-6 z-50 bg-skyblue hover:bg-skyblue-600 text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center focus:outline-none transition-all duration-300">
+  <button id="scroll-to-top"
+    class="fixed bottom-6 right-6 z-50 bg-skyblue hover:bg-skyblue-600 text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center focus:outline-none transition-all duration-300">
     <i class="fa-solid fa-arrow-up"></i>
   </button>
 
   <!-- Header Section -->
-  <header class="sticky top-0 z-40 w-full transition-all duration-300 glass-card bg-white/80 dark:bg-navy-900/80 shadow-sm">
+  <header
+    class="sticky top-0 z-40 w-full transition-all duration-300 glass-card bg-white/80 dark:bg-navy-900/80 shadow-sm">
     <!-- Main Navigation Menu -->
     <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-4 xl:px-8 py-4 flex items-center justify-between">
       <!-- Logo -->
       <a href="index.html" class="flex items-center gap-2 group">
-        <div class="w-10 h-10 rounded-full bg-skyblue flex items-center justify-center text-white text-xl shadow-md group-hover:scale-110 transition-transform">
+        <div
+          class="w-10 h-10 rounded-full bg-skyblue flex items-center justify-center text-white text-xl shadow-md group-hover:scale-110 transition-transform">
           <i class="fa-solid fa-paw"></i>
         </div>
-        <span class="font-display text-2xl font-bold tracking-tight text-navy-900 dark:text-white">Paw<span class="text-skyblue">Palace</span></span>
+        <span class="font-display text-2xl font-bold tracking-tight text-navy-900 dark:text-white">Paw<span
+            class="text-skyblue">Palace</span></span>
       </a>
 
       <!-- Desktop Nav Links -->
       <div class="hidden lg:flex items-center lg:gap-4 xl:gap-8 font-medium">
-        <a href="index.html" class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Home 1</a>
-        <a href="home2.html" class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Home 2</a>
-        <a href="about.html" class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">About Us</a>
-        <a href="services.html" class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Services</a>
-        <a href="blog.html" class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Blog</a>
-        <a href="contact.html" class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Contact</a>
-        <a href="dashboard.html" class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Dashboard</a>
+        <a href="index.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Home
+          1</a>
+        <a href="home2.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Home
+          2</a>
+        <a href="about.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">About
+          Us</a>
+        <a href="services.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Services</a>
+        <a href="blog.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Blog</a>
+        <a href="contact.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Contact</a>
+        <a href="dashboard.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue dark:hover:text-skyblue pb-1 transition-colors">Dashboard</a>
       </div>
 
       <!-- Action Buttons -->
       <div class="hidden lg:flex items-center lg:gap-3 xl:gap-4">
         <!-- RTL & Theme Toggles -->
-        <button class="rtl-toggle-btn w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-navy-800 dark:hover:bg-navy-700 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-navy-700 shadow-sm flex items-center justify-center text-xs font-bold"><span class="rtl-text">RTL</span></button>
-        <button class="theme-toggle-btn w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-navy-800 dark:hover:bg-navy-700 flex items-center justify-center shadow-sm">
+        <button
+          class="rtl-toggle-btn w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-navy-800 dark:hover:bg-navy-700 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-navy-700 shadow-sm flex items-center justify-center text-xs font-bold"><span
+            class="rtl-text">RTL</span></button>
+        <button
+          class="theme-toggle-btn w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-navy-800 dark:hover:bg-navy-700 flex items-center justify-center shadow-sm">
           <i class="fa-solid fa-moon text-slate-700 dark:text-slate-300"></i>
         </button>
-        <a href="signup.html" class="bg-skyblue hover:bg-skyblue-600 text-white px-5 py-2.5 rounded-full font-semibold shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">Signup</a>
+        <a href="signup.html"
+          class="bg-skyblue hover:bg-skyblue-600 text-white px-5 py-2.5 rounded-full font-semibold shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">Signup</a>
       </div>
 
       <!-- Mobile Hamburger Button -->
-      <button id="mobile-menu-btn" class="lg:hidden text-navy-800 dark:text-white focus:outline-none" aria-label="Toggle Menu">
+      <button id="mobile-menu-btn" class="lg:hidden text-navy-800 dark:text-white focus:outline-none"
+        aria-label="Toggle Menu">
         <i class="fa-solid fa-bars text-2xl"></i>
       </button>
     </nav>
 
     <!-- Mobile Menu Overlay -->
-    <div id="mobile-menu" class="hidden lg:hidden bg-white/95 dark:bg-navy-900/95 border-t border-slate-100 dark:border-navy-800 transition-all duration-300 absolute left-0 w-full py-6 px-4 shadow-xl">
+    <div id="mobile-menu"
+      class="hidden lg:hidden bg-white/95 dark:bg-navy-900/95 border-t border-slate-100 dark:border-navy-800 transition-all duration-300 absolute left-0 w-full py-6 px-4 shadow-xl">
       <div class="flex flex-col gap-4 font-medium">
-        <a href="index.html" class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">Home 1</a>
-        <a href="home2.html" class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">Home 2</a>
-        <a href="about.html" class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">About Us</a>
-        <a href="services.html" class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">Services</a>
-        <a href="blog.html" class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">Blog</a>
-        <a href="contact.html" class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">Contact</a>
-        <a href="dashboard.html" class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">Dashboard</a>
+        <a href="index.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">Home
+          1</a>
+        <a href="home2.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">Home
+          2</a>
+        <a href="about.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">About
+          Us</a>
+        <a href="services.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">Services</a>
+        <a href="blog.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">Blog</a>
+        <a href="contact.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">Contact</a>
+        <a href="dashboard.html"
+          class="nav-link text-navy-700 dark:text-navy-200 hover:text-skyblue py-2 border-b border-slate-100 dark:border-navy-800">Dashboard</a>
         <div class="flex flex-wrap gap-4 pt-4">
           <!-- RTL & Theme Mobile Toggles -->
           <div class="flex items-center gap-3 w-full pb-2 border-b border-slate-100 dark:border-navy-800">
-            <button class="rtl-toggle-btn w-9 h-9 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-navy-700 shadow-sm flex items-center justify-center text-xs font-bold"><span class="rtl-text">RTL</span></button>
-            <button class="theme-toggle-btn w-9 h-9 rounded-full bg-slate-100 dark:bg-navy-800 flex items-center justify-center shadow-sm">
+            <button
+              class="rtl-toggle-btn w-9 h-9 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-navy-700 shadow-sm flex items-center justify-center text-xs font-bold"><span
+                class="rtl-text">RTL</span></button>
+            <button
+              class="theme-toggle-btn w-9 h-9 rounded-full bg-slate-100 dark:bg-navy-800 flex items-center justify-center shadow-sm">
               <i class="fa-solid fa-moon text-slate-700 dark:text-slate-300"></i>
             </button>
           </div>
-          <a href="signup.html" class="flex-1 text-center bg-skyblue py-2.5 rounded-full text-white font-semibold">Signup</a>
+          <a href="signup.html"
+            class="flex-1 text-center bg-skyblue py-2.5 rounded-full text-white font-semibold">Signup</a>
         </div>
       </div>
     </div>
   </header>
 
   <!-- Hero Section -->
-  <section class="relative py-28 lg:py-40 text-center overflow-hidden">
+  <section class="relative py-16 sm:py-28 lg:py-40 text-center overflow-hidden">
     <!-- Background Image (friendly dog greeting scene — unique, not repeated on other pages) -->
-    <img src="https://images.unsplash.com/photo-1534361960057-19889db9621e?auto=format&fit=crop&q=80&w=1600"
-      alt="Friendly dog welcoming you to PawPalace"
-      class="absolute inset-0 w-full h-full object-cover object-center">
+    <img src="https://images.pexels.com/photos/4226261/pexels-photo-4226261.jpeg"
+      alt="Friendly dog welcoming you to PawPalace" class="absolute inset-0 w-full h-full object-cover object-center">
     <!-- Dark Overlay -->
     <div class="absolute inset-0 bg-gradient-to-b from-navy-950/80 via-navy-900/70 to-navy-950/85"></div>
 
     <!-- Content -->
     <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8" data-aos="zoom-in">
-      <span class="inline-flex items-center gap-2 bg-skyblue/20 border border-skyblue/40 backdrop-blur-sm text-skyblue font-semibold tracking-wider uppercase text-xs px-4 py-1.5 rounded-full mb-6">
+      <span
+        class="inline-flex items-center gap-2 bg-skyblue/20 border border-skyblue/40 backdrop-blur-sm text-skyblue font-semibold tracking-wider uppercase text-xs px-4 py-1.5 rounded-full mb-6">
         <i class="fa-solid fa-envelope-open-text"></i> Connect With Us
       </span>
-      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-display font-extrabold text-white mb-6 leading-tight drop-shadow-lg">
+      <h1
+        class="text-3xl sm:text-5xl lg:text-6xl font-display font-extrabold text-white mb-6 leading-tight drop-shadow-lg">
         Contact Our <span class="text-skyblue">Palace Staff</span>
       </h1>
-      <p class="text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto">
-        Have questions about reservations, vaccine guidelines, or booking private webcams? Drop us a note or call us directly.
+      <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto">
+        Have questions about reservations, vaccine guidelines, or booking private webcams? Drop us a note or call us
+        directly.
       </p>
     </div>
   </section>
@@ -176,28 +215,34 @@
   <!-- Contact Form & Info Grid -->
   <section class="py-20 bg-white dark:bg-navy-900 transition-colors">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12">
-      
+
       <!-- Contact Info Section -->
       <div class="lg:col-span-5 space-y-8" data-aos="fade-right">
         <div>
           <h2 class="text-2xl font-display font-bold text-navy-900 dark:text-white mb-6">Facility Information</h2>
           <div class="space-y-4">
             <div class="flex items-start gap-4">
-              <div class="w-10 h-10 rounded-xl bg-skyblue/10 text-skyblue flex items-center justify-center text-lg flex-shrink-0"><i class="fa-solid fa-location-dot"></i></div>
+              <div
+                class="w-10 h-10 rounded-xl bg-skyblue/10 text-skyblue flex items-center justify-center text-lg flex-shrink-0">
+                <i class="fa-solid fa-location-dot"></i></div>
               <div>
                 <h4 class="font-bold text-sm text-navy-900 dark:text-white">Physical Address</h4>
                 <p class="text-xs text-slate-500 mt-1">101 Royal Canine Lane, London, UK</p>
               </div>
             </div>
             <div class="flex items-start gap-4">
-              <div class="w-10 h-10 rounded-xl bg-skyblue/10 text-skyblue flex items-center justify-center text-lg flex-shrink-0"><i class="fa-solid fa-envelope"></i></div>
+              <div
+                class="w-10 h-10 rounded-xl bg-skyblue/10 text-skyblue flex items-center justify-center text-lg flex-shrink-0">
+                <i class="fa-solid fa-envelope"></i></div>
               <div>
                 <h4 class="font-bold text-sm text-navy-900 dark:text-white">General Inquiries</h4>
                 <p class="text-xs text-slate-500 mt-1">info@Paw.co.uk</p>
               </div>
             </div>
             <div class="flex items-start gap-4">
-              <div class="w-10 h-10 rounded-xl bg-red-100 text-red-600 flex items-center justify-center text-lg flex-shrink-0"><i class="fa-solid fa-phone"></i></div>
+              <div
+                class="w-10 h-10 rounded-xl bg-red-100 text-red-600 flex items-center justify-center text-lg flex-shrink-0">
+                <i class="fa-solid fa-phone"></i></div>
               <div>
                 <h4 class="font-bold text-sm text-navy-900 dark:text-white">24/7 Emergency Helpline</h4>
                 <a href="tel:5553437297" class="text-xs text-red-600 font-bold hover:underline">(555) 343-7297</a>
@@ -208,12 +253,21 @@
 
         <!-- Social Media Links -->
         <div class="pt-4">
-          <h4 class="font-display font-bold text-sm text-navy-900 dark:text-white uppercase tracking-wider mb-3">Connect With Us</h4>
+          <h4 class="font-display font-bold text-sm text-navy-900 dark:text-white uppercase tracking-wider mb-3">Connect
+            With Us</h4>
           <div class="flex gap-3">
-            <a href="#" style="display: flex !important;" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-navy-800 text-slate-600 dark:text-slate-300 flex items-center justify-center transition-colors shadow-sm"><i class="fa-brands fa-facebook-f"></i></a>
-            <a href="#" style="display: flex !important;" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-navy-800 text-slate-600 dark:text-slate-300 flex items-center justify-center transition-colors shadow-sm"><i class="fa-brands fa-instagram"></i></a>
-            <a href="#" style="display: flex !important;" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-navy-800 text-slate-600 dark:text-slate-300 flex items-center justify-center transition-colors shadow-sm"><i class="fa-brands fa-twitter"></i></a>
-            <a href="#" style="display: flex !important;" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-navy-800 text-slate-600 dark:text-slate-300 flex items-center justify-center transition-colors shadow-sm"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" style="display: flex !important;"
+              class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-navy-800 text-slate-600 dark:text-slate-300 flex items-center justify-center transition-colors shadow-sm"><i
+                class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" style="display: flex !important;"
+              class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-navy-800 text-slate-600 dark:text-slate-300 flex items-center justify-center transition-colors shadow-sm"><i
+                class="fa-brands fa-instagram"></i></a>
+            <a href="#" style="display: flex !important;"
+              class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-navy-800 text-slate-600 dark:text-slate-300 flex items-center justify-center transition-colors shadow-sm"><i
+                class="fa-brands fa-twitter"></i></a>
+            <a href="#" style="display: flex !important;"
+              class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-navy-800 text-slate-600 dark:text-slate-300 flex items-center justify-center transition-colors shadow-sm"><i
+                class="fa-brands fa-youtube"></i></a>
           </div>
         </div>
 
@@ -245,24 +299,37 @@
           <h3 class="font-display font-bold text-2xl mb-6 text-navy-900 dark:text-white">Send Us A Message</h3>
           <form id="contact-form" class="space-y-6">
             <div>
-              <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1">Your Full Name</label>
-              <input type="text" id="name" class="w-full bg-white dark:bg-navy-800 border border-slate-200 dark:border-navy-700 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-skyblue dark:text-white" placeholder="John Doe">
+              <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1">Your
+                Full Name</label>
+              <input type="text" id="name"
+                class="w-full bg-white dark:bg-navy-800 border border-slate-200 dark:border-navy-700 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-skyblue dark:text-white"
+                placeholder="John Doe">
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div>
-                <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1">Email Address</label>
-                <input type="email" id="email" class="w-full bg-white dark:bg-navy-800 border border-slate-200 dark:border-navy-700 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-skyblue dark:text-white" placeholder="john@example.com">
+                <label for="email"
+                  class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1">Email Address</label>
+                <input type="email" id="email"
+                  class="w-full bg-white dark:bg-navy-800 border border-slate-200 dark:border-navy-700 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-skyblue dark:text-white"
+                  placeholder="john@example.com">
               </div>
               <div>
-                <label for="phone" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1">Phone Number</label>
-                <input type="tel" id="phone" class="w-full bg-white dark:bg-navy-800 border border-slate-200 dark:border-navy-700 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-skyblue dark:text-white" placeholder="(555) 000-0000">
+                <label for="phone"
+                  class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1">Phone Number</label>
+                <input type="tel" id="phone"
+                  class="w-full bg-white dark:bg-navy-800 border border-slate-200 dark:border-navy-700 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-skyblue dark:text-white"
+                  placeholder="(555) 000-0000">
               </div>
             </div>
             <div>
-              <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1">Message</label>
-              <textarea id="message" rows="5" class="w-full bg-white dark:bg-navy-800 border border-slate-200 dark:border-navy-700 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-skyblue dark:text-white" placeholder="How can we help your pet?"></textarea>
+              <label for="message"
+                class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1">Message</label>
+              <textarea id="message" rows="5"
+                class="w-full bg-white dark:bg-navy-800 border border-slate-200 dark:border-navy-700 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-skyblue dark:text-white"
+                placeholder="How can we help your pet?"></textarea>
             </div>
-            <button type="submit" class="w-full bg-skyblue hover:bg-skyblue-600 text-white font-bold py-3.5 rounded-xl shadow-md transition-all flex items-center justify-center gap-2">
+            <button type="submit"
+              class="w-full bg-skyblue hover:bg-skyblue-600 text-white font-bold py-3.5 rounded-xl shadow-md transition-all flex items-center justify-center gap-2">
               Send Message <i class="fa-solid fa-paper-plane"></i>
             </button>
           </form>
@@ -274,7 +341,10 @@
   <!-- Embedded Google Map -->
   <section class="w-full h-[450px] relative border-b border-t border-slate-100 dark:border-navy-800" data-aos="fade-up">
     <!-- Working Embedded Map Iframe -->
-    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2483.5404239401736!2d-0.12992688423023102!3d51.50329727963435!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487604c323eb9da1%3A0x17b31f0cfcb2e073!2sPalace%20of%20Westminster!5e0!3m2!1sen!2suk!4v1655979603503!5m2!1sen!2suk" class="w-full h-full border-0 absolute inset-0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2483.5404239401736!2d-0.12992688423023102!3d51.50329727963435!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487604c323eb9da1%3A0x17b31f0cfcb2e073!2sPalace%20of%20Westminster!5e0!3m2!1sen!2suk!4v1655979603503!5m2!1sen!2suk"
+      class="w-full h-full border-0 absolute inset-0" allowfullscreen="" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"></iframe>
   </section>
 
   <!-- FAQ Accordion Preview -->
@@ -286,24 +356,32 @@
 
       <div class="space-y-4" data-aos="fade-up">
         <!-- FAQ 1 -->
-        <div class="bg-white dark:bg-navy-900 border border-slate-200 dark:border-navy-800 rounded-2xl overflow-hidden shadow-sm">
-          <button class="faq-question w-full text-left p-5 font-display font-bold text-lg sm:text-xl text-navy-900 dark:text-white flex justify-between items-center focus:outline-none">
+        <div
+          class="bg-white dark:bg-navy-900 border border-slate-200 dark:border-navy-800 rounded-2xl overflow-hidden shadow-sm">
+          <button
+            class="faq-question w-full text-left p-5 font-display font-bold text-lg sm:text-xl text-navy-900 dark:text-white flex justify-between items-center focus:outline-none">
             <span>What forms of payment do you accept?</span>
             <i class="fa-solid fa-chevron-down faq-icon text-skyblue transition-transform duration-300"></i>
           </button>
-          <div class="faq-answer hidden p-5 pt-0 text-base sm:text-lg text-slate-700 dark:text-slate-300 border-t border-slate-100 dark:border-navy-800">
-            We accept all major credit and debit cards (Visa, MasterCard, Amex), Apple Pay, and secure online direct bank transfers via the pet parent billing panel.
+          <div
+            class="faq-answer hidden p-5 pt-0 text-base sm:text-lg text-slate-700 dark:text-slate-300 border-t border-slate-100 dark:border-navy-800">
+            We accept all major credit and debit cards (Visa, MasterCard, Amex), Apple Pay, and secure online direct
+            bank transfers via the pet parent billing panel.
           </div>
         </div>
 
         <!-- FAQ 2 -->
-        <div class="bg-white dark:bg-navy-900 border border-slate-200 dark:border-navy-800 rounded-2xl overflow-hidden shadow-sm">
-          <button class="faq-question w-full text-left p-5 font-display font-bold text-lg sm:text-xl text-navy-900 dark:text-white flex justify-between items-center focus:outline-none">
+        <div
+          class="bg-white dark:bg-navy-900 border border-slate-200 dark:border-navy-800 rounded-2xl overflow-hidden shadow-sm">
+          <button
+            class="faq-question w-full text-left p-5 font-display font-bold text-lg sm:text-xl text-navy-900 dark:text-white flex justify-between items-center focus:outline-none">
             <span>Can I customize feeding types for boarding?</span>
             <i class="fa-solid fa-chevron-down faq-icon text-skyblue transition-transform duration-300"></i>
           </button>
-          <div class="faq-answer hidden p-5 pt-0 text-base sm:text-lg text-slate-700 dark:text-slate-300 border-t border-slate-100 dark:border-navy-800">
-            Absolutely. You can log raw diets, custom kibble ratios, wet food mix-ins, and specific timing requirements directly in your dashboard profile page.
+          <div
+            class="faq-answer hidden p-5 pt-0 text-base sm:text-lg text-slate-700 dark:text-slate-300 border-t border-slate-100 dark:border-navy-800">
+            Absolutely. You can log raw diets, custom kibble ratios, wet food mix-ins, and specific timing requirements
+            directly in your dashboard profile page.
           </div>
         </div>
       </div>
@@ -311,7 +389,8 @@
   </section>
 
   <!-- Footer Section -->
-  <footer class="bg-white dark:bg-navy-900 text-slate-800 dark:text-white pt-16 pb-8 border-t border-slate-200 dark:border-slate-800 transition-colors">
+  <footer
+    class="bg-white dark:bg-navy-900 text-slate-800 dark:text-white pt-16 pb-8 border-t border-slate-200 dark:border-slate-800 transition-colors">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
         <!-- Brand & Description -->
@@ -321,16 +400,26 @@
               class="w-10 h-10 rounded-full bg-skyblue flex items-center justify-center text-white text-xl shadow-md group-hover:scale-110 transition-transform">
               <i class="fa-solid fa-paw"></i>
             </div>
-            <span class="font-display text-2xl font-bold tracking-tight text-navy-900 dark:text-white">Paw<span class="text-skyblue">Palace</span></span>
+            <span class="font-display text-2xl font-bold tracking-tight text-navy-900 dark:text-white">Paw<span
+                class="text-skyblue">Palace</span></span>
           </a>
           <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed mb-6">
-            Five-star resort hospitality offering premium supervised daycare, overnight boarding suites, professional grooming, and direct webcam monitoring.
+            Five-star resort hospitality offering premium supervised daycare, overnight boarding suites, professional
+            grooming, and direct webcam monitoring.
           </p>
           <div class="flex gap-4">
-            <a href="#" style="display: flex !important;" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
-            <a href="#" style="display: flex !important;" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center transition-colors"><i class="fa-brands fa-instagram"></i></a>
-            <a href="#" style="display: flex !important;" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center transition-colors"><i class="fa-brands fa-twitter"></i></a>
-            <a href="#" style="display: flex !important;" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center transition-colors"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" style="display: flex !important;"
+              class="w-8 h-8 rounded-full bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center transition-colors"><i
+                class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" style="display: flex !important;"
+              class="w-8 h-8 rounded-full bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center transition-colors"><i
+                class="fa-brands fa-instagram"></i></a>
+            <a href="#" style="display: flex !important;"
+              class="w-8 h-8 rounded-full bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center transition-colors"><i
+                class="fa-brands fa-twitter"></i></a>
+            <a href="#" style="display: flex !important;"
+              class="w-8 h-8 rounded-full bg-slate-100 hover:bg-skyblue hover:text-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center transition-colors"><i
+                class="fa-brands fa-youtube"></i></a>
           </div>
         </div>
 
@@ -340,9 +429,12 @@
           <ul class="space-y-3 text-sm text-slate-500 dark:text-slate-400">
             <li><a href="index.html" class="hover:text-skyblue dark:hover:text-white transition-colors">Home 1</a></li>
             <li><a href="home2.html" class="hover:text-skyblue dark:hover:text-white transition-colors">Home 2</a></li>
-            <li><a href="about.html" class="hover:text-skyblue dark:hover:text-white transition-colors">About Us</a></li>
-            <li><a href="blog.html" class="hover:text-skyblue dark:hover:text-white transition-colors">Blog & Resources</a></li>
-            <li><a href="contact.html" class="hover:text-skyblue dark:hover:text-white transition-colors">Contact</a></li>
+            <li><a href="about.html" class="hover:text-skyblue dark:hover:text-white transition-colors">About Us</a>
+            </li>
+            <li><a href="blog.html" class="hover:text-skyblue dark:hover:text-white transition-colors">Blog &
+                Resources</a></li>
+            <li><a href="contact.html" class="hover:text-skyblue dark:hover:text-white transition-colors">Contact</a>
+            </li>
           </ul>
         </div>
 
@@ -350,31 +442,46 @@
         <div>
           <h4 class="font-bold text-lg mb-6 border-l-4 border-skyblue pl-3">Our Services</h4>
           <ul class="space-y-3 text-sm text-slate-500 dark:text-slate-400">
-            <li><a href="services.html" class="hover:text-skyblue dark:hover:text-white transition-colors">Daycare Playgroup</a></li>
-            <li><a href="services.html" class="hover:text-skyblue dark:hover:text-white transition-colors">Luxury Suite Boarding</a></li>
-            <li><a href="services.html" class="hover:text-skyblue dark:hover:text-white transition-colors">Grooming & Bubble Spa</a></li>
-            <li><a href="services.html" class="hover:text-skyblue dark:hover:text-white transition-colors">Puppy Socialization</a></li>
-            <li><a href="services.html" class="hover:text-skyblue dark:hover:text-white transition-colors">Pet Taxi Transportation</a></li>
+            <li><a href="services.html" class="hover:text-skyblue dark:hover:text-white transition-colors">Daycare
+                Playgroup</a></li>
+            <li><a href="services.html" class="hover:text-skyblue dark:hover:text-white transition-colors">Luxury Suite
+                Boarding</a></li>
+            <li><a href="services.html" class="hover:text-skyblue dark:hover:text-white transition-colors">Grooming &
+                Bubble Spa</a></li>
+            <li><a href="services.html" class="hover:text-skyblue dark:hover:text-white transition-colors">Puppy
+                Socialization</a></li>
+            <li><a href="services.html" class="hover:text-skyblue dark:hover:text-white transition-colors">Pet Taxi
+                Transportation</a></li>
           </ul>
         </div>
 
         <!-- Contact & Newsletter -->
         <div>
           <h4 class="font-bold text-lg mb-6 border-l-4 border-skyblue pl-3">Get in Touch</h4>
-          <p class="text-sm text-slate-500 dark:text-slate-400 mb-3"><i class="fa-solid fa-location-dot text-skyblue mr-2 rtl:ml-2 rtl:mr-0"></i> 101 Royal Canine Lane, London, UK</p>
-          <p class="text-sm text-slate-500 dark:text-slate-400 mb-3"><i class="fa-solid fa-envelope text-skyblue mr-2 rtl:ml-2 rtl:mr-0"></i> info@Paw.co.uk</p>
-          <p class="text-sm text-slate-500 dark:text-slate-400 mb-6"><i class="fa-solid fa-phone text-skyblue mr-2 rtl:ml-2 rtl:mr-0"></i> Emergency: (555) 343-7297</p>
-          
-          <h5 class="text-xs uppercase font-bold text-slate-500 dark:text-slate-400 mb-3 tracking-wider">Join Our Newsletter</h5>
+          <p class="text-sm text-slate-500 dark:text-slate-400 mb-3"><i
+              class="fa-solid fa-location-dot text-skyblue mr-2 rtl:ml-2 rtl:mr-0"></i> 101 Royal Canine Lane, London,
+            UK</p>
+          <p class="text-sm text-slate-500 dark:text-slate-400 mb-3"><i
+              class="fa-solid fa-envelope text-skyblue mr-2 rtl:ml-2 rtl:mr-0"></i> info@Paw.co.uk</p>
+          <p class="text-sm text-slate-500 dark:text-slate-400 mb-6"><i
+              class="fa-solid fa-phone text-skyblue mr-2 rtl:ml-2 rtl:mr-0"></i> Emergency: (555) 343-7297</p>
+
+          <h5 class="text-xs uppercase font-bold text-slate-500 dark:text-slate-400 mb-3 tracking-wider">Join Our
+            Newsletter</h5>
           <form class="flex gap-2">
-            <input type="email" placeholder="Your Email" class="bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white rounded-lg px-3 py-2 w-full focus:outline-none focus:border-skyblue" required>
-            <button type="submit" class="bg-skyblue hover:bg-skyblue-600 text-white rounded-lg px-4 flex items-center justify-center"><i class="fa-solid fa-paper-plane"></i></button>
+            <input type="email" placeholder="Your Email"
+              class="bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white rounded-lg px-3 py-2 w-full focus:outline-none focus:border-skyblue"
+              required>
+            <button type="submit"
+              class="bg-skyblue hover:bg-skyblue-600 text-white rounded-lg px-4 flex items-center justify-center"><i
+                class="fa-solid fa-paper-plane"></i></button>
           </form>
         </div>
       </div>
 
       <!-- Copyright -->
-      <div class="pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-4">
+      <div
+        class="pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-4">
         <span>&copy; 2026 PawPalace. All Rights Reserved.</span>
         <div class="flex gap-4">
           <a href="#" class="hover:underline hover:text-skyblue dark:hover:text-white">Privacy Policy</a>
@@ -396,4 +503,5 @@
   <!-- Main Script -->
   <script src="js/main.js"></script>
 </body>
+
 </html>
